@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { AboutNav } from "@/components/about/AboutNav";
-import { CtaBand } from "@/components/home/CtaBand";
 import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
 import { PageHeader } from "@/components/ui/Section";
 import { quality } from "@/content/pages";
@@ -58,7 +57,6 @@ export default function QualityPage() {
         <PolicyCard id="quality-heading" title="Quality Policy" items={quality.qualityPolicy} tone="grey" />
         <PolicyCard id="safety-heading" title="Health & Safety Policy" items={quality.safetyPolicy} tone="red" />
       </div>
-      <CtaBand />
     </>
   );
 }

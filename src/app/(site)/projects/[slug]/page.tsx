@@ -158,7 +158,7 @@ export default async function ProjectPage({ params }: PageProps<"/projects/[slug
           </div>
         </section>
       )}
-      <CtaBand title="Planning a similar project?" />
+      <CtaBand title="Planning a similar project?" text="Tell us about it and our team will get back to you." />
     </>
   );
 }

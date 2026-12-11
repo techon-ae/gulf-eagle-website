@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { AboutNav } from "@/components/about/AboutNav";
-import { CtaBand } from "@/components/home/CtaBand";
 import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
 import { PageHeader } from "@/components/ui/Section";
 import { SiteImage } from "@/components/ui/SiteImage";
@@ -50,7 +49,6 @@ export default function ChairmanPage() {
           </div>
         </figure>
       </section>
-      <CtaBand />
     </>
   );
 }

@@ -40,7 +40,7 @@ export default async function ProjectsPage() {
       >
         <ProjectsExplorer projects={projects} />
       </Suspense>
-      <CtaBand />
+      <CtaBand title="Have a project in mind?" text="Tell us what you need to build and our team will get back to you." />
     </>
   );
 }

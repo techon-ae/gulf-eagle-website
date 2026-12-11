@@ -132,7 +132,7 @@ export default async function ServicePage({ params }: PageProps<"/services/[slug
           ))}
         </ul>
       </nav>
-      <CtaBand />
+      <CtaBand title={`Talk to us about ${service.title}`} text="Send us your requirements and our team will get back to you." />
     </>
   );
 }

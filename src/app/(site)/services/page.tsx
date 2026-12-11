@@ -34,7 +34,7 @@ export default async function ServicesPage() {
         </div>
       </section>
       <Specialties />
-      <CtaBand />
+      <CtaBand title="Not sure which service you need?" text="Describe your project and we will point you to the right team." />
     </>
   );
 }

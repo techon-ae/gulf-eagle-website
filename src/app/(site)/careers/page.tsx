@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { CtaBand } from "@/components/home/CtaBand";
 import { ApplyForm } from "@/components/forms/ApplyForm";
 import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
 import { ArrowUpRight } from "@/components/ui/icons";
@@ -64,7 +63,6 @@ export default async function CareersPage() {
           </div>
         )}
       </section>
-      <CtaBand />
     </>
   );
 }
