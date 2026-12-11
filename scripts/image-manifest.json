@@ -1,0 +1,394 @@
+{
+  "rawRoot": "assets-source/raw/Gulf-Eagle-Website-Images",
+  "images": [
+    {
+      "src": "01-originals/img/logo.png",
+      "out": "brand/gec-logo",
+      "alt": "Gulf Eagle Contracting Co. logo",
+      "note": "Raster logo 280x60: replace with vector"
+    },
+    {
+      "src": "03-brochure/embedded-images/p01-00-page-art.jpg",
+      "crop": [
+        60,
+        880,
+        840,
+        316
+      ],
+      "out": "brand/gec-cover-towers-abu-dhabi",
+      "alt": "Gulf Eagle Contracting tower buildings in Abu Dhabi from the company brochure cover"
+    },
+    {
+      "src": "03-brochure/photo-crops/al-nahyan-tower.png",
+      "out": "projects/residential-tower-al-nahyan-abu-dhabi-01",
+      "alt": "Residential tower with blue glass facade in Al Nahyan, Abu Dhabi, built by Gulf Eagle Contracting"
+    },
+    {
+      "src": "03-brochure/embedded-images/p13-16-page-art.jpg",
+      "crop": [
+        144,
+        246,
+        492,
+        684
+      ],
+      "out": "projects/office-tower-abu-dhabi-01",
+      "alt": "High-rise office and residential tower with palm trees in Abu Dhabi"
+    },
+    {
+      "src": "03-brochure/embedded-images/p14-17-page-art.jpg",
+      "crop": [
+        135,
+        255,
+        495,
+        675
+      ],
+      "out": "projects/residential-tower-al-nahyan-abu-dhabi-02",
+      "alt": "Residential tower with beige and glass facade in Al Nahyan, Abu Dhabi"
+    },
+    {
+      "src": "03-brochure/photo-crops/musaffah-commercial-building.png",
+      "out": "projects/commercial-building-musaffah-abu-dhabi-01",
+      "alt": "Commercial residential building with arched glass entrance in Musaffah, Abu Dhabi"
+    },
+    {
+      "src": "03-brochure/embedded-images/p16-19-page-art.jpg",
+      "crop": [
+        135,
+        255,
+        495,
+        675
+      ],
+      "out": "projects/residential-tower-abu-dhabi-03",
+      "alt": "White high-rise residential tower in Abu Dhabi"
+    },
+    {
+      "src": "03-brochure/embedded-images/p18-21-page-art.jpg",
+      "crop": [
+        144,
+        255,
+        597,
+        330
+      ],
+      "out": "projects/villa-compound-khalifa-city-abu-dhabi-01",
+      "alt": "Row of sand-coloured villas in a residential compound in Khalifa City A, Abu Dhabi",
+      "note": "May be a render; confirm before presenting as completed work"
+    },
+    {
+      "src": "03-brochure/embedded-images/p19-22-page-art.jpg",
+      "crop": [
+        144,
+        426,
+        612,
+        225
+      ],
+      "out": "projects/residential-villas-abu-dhabi-01",
+      "alt": "Residential villas with garages in an Abu Dhabi villa compound"
+    },
+    {
+      "src": "03-brochure/embedded-images/p19-22-page-art.jpg",
+      "crop": [
+        144,
+        835,
+        510,
+        220
+      ],
+      "out": "projects/residential-villas-abu-dhabi-02",
+      "alt": "Two-storey residential villa with arched windows in Abu Dhabi"
+    },
+    {
+      "src": "03-brochure/embedded-images/p20-23-page-art.jpg",
+      "crop": [
+        0,
+        340,
+        901,
+        355
+      ],
+      "out": "projects/villa-compound-khalifa-city-abu-dhabi-02",
+      "alt": "Large villa with boundary wall in a compound in Khalifa City A, Abu Dhabi"
+    },
+    {
+      "src": "03-brochure/embedded-images/p21-24-page-art.jpg",
+      "crop": [
+        0,
+        260,
+        640,
+        420
+      ],
+      "out": "projects/residential-villa-abu-dhabi-03",
+      "alt": "Cream residential villa with arched windows and balconies in Abu Dhabi"
+    },
+    {
+      "src": "03-brochure/embedded-images/p22-25-page-art.jpg",
+      "crop": [
+        0,
+        340,
+        901,
+        380
+      ],
+      "out": "projects/villa-compound-khalifa-city-abu-dhabi-03",
+      "alt": "Villa compound buildings with garage doors in Khalifa City, Abu Dhabi"
+    },
+    {
+      "src": "03-brochure/embedded-images/p23-26-page-art.jpg",
+      "crop": [
+        0,
+        445,
+        780,
+        245
+      ],
+      "out": "projects/residential-villas-abu-dhabi-04",
+      "alt": "Row of residential villas along a street in Abu Dhabi"
+    },
+    {
+      "src": "03-brochure/embedded-images/p26-29-page-art.jpg",
+      "crop": [
+        0,
+        285,
+        840,
+        540
+      ],
+      "out": "projects/luxury-villa-interior-abu-dhabi-01",
+      "alt": "Luxury villa living room with fireplace and classic furniture"
+    },
+    {
+      "src": "03-brochure/embedded-images/p27-30-page-art.jpg",
+      "crop": [
+        80,
+        285,
+        680,
+        450
+      ],
+      "out": "projects/luxury-villa-interior-abu-dhabi-02",
+      "alt": "Luxury villa study with carved wooden panelling and built-in cabinets"
+    },
+    {
+      "src": "03-brochure/embedded-images/p28-31-page-art.jpg",
+      "crop": [
+        15,
+        675,
+        825,
+        390
+      ],
+      "out": "services/metal-structure-arched-steel-building",
+      "alt": "Arched steel structure building with large doors, built by Gulf Eagle Contracting"
+    },
+    {
+      "src": "03-brochure/embedded-images/p29-32-page-art.jpg",
+      "crop": [
+        144,
+        231,
+        600,
+        429
+      ],
+      "out": "services/metal-structure-steel-frame",
+      "alt": "Steel frame of an industrial building under construction"
+    },
+    {
+      "src": "03-brochure/embedded-images/p29-32-page-art.jpg",
+      "crop": [
+        144,
+        696,
+        600,
+        369
+      ],
+      "out": "services/metal-structure-warehouse-interior",
+      "alt": "Interior of a large steel-frame warehouse"
+    },
+    {
+      "src": "03-brochure/embedded-images/p30-33-page-art.jpg",
+      "crop": [
+        90,
+        720,
+        810,
+        330
+      ],
+      "out": "services/caravans-porta-cabins-row",
+      "alt": "Row of prefabricated porta cabins with air-conditioning units"
+    },
+    {
+      "src": "03-brochure/embedded-images/p30-33-page-art.jpg",
+      "crop": [
+        90,
+        420,
+        510,
+        285
+      ],
+      "out": "services/caravans-wooden-cabin",
+      "alt": "Prefabricated wooden-finish cabin manufactured by Gulf Eagle Contracting"
+    },
+    {
+      "src": "03-brochure/embedded-images/p31-34-page-art.jpg",
+      "crop": [
+        144,
+        216,
+        576,
+        489
+      ],
+      "out": "services/caravans-mobile-house-transport",
+      "alt": "Mobile house caravan being loaded onto a truck for delivery"
+    },
+    {
+      "src": "03-brochure/embedded-images/p31-34-page-art.jpg",
+      "crop": [
+        0,
+        720,
+        720,
+        384
+      ],
+      "out": "services/caravans-two-storey-cabins",
+      "alt": "Two-storey prefabricated accommodation cabins with external staircase"
+    },
+    {
+      "src": "03-brochure/embedded-images/p32-35-page-art.jpg",
+      "crop": [
+        90,
+        774,
+        675,
+        330
+      ],
+      "out": "projects/military-k-span-shelters-01",
+      "alt": "K-Span arched steel shelters at a desert military site"
+    },
+    {
+      "src": "03-brochure/embedded-images/p33-36-page-art.jpg",
+      "crop": [
+        144,
+        225,
+        597,
+        396
+      ],
+      "out": "projects/k-span-construction-01",
+      "alt": "K-Span arched steel structure being assembled on site"
+    },
+    {
+      "src": "03-brochure/embedded-images/p34-37-page-art.jpg",
+      "crop": [
+        0,
+        201,
+        830,
+        579
+      ],
+      "out": "projects/k-span-car-sheds-abu-dhabi-01",
+      "alt": "K-Span steel car parking sheds in Abu Dhabi"
+    },
+    {
+      "src": "03-brochure/photo-crops/k-span-covered-parking.png",
+      "out": "projects/k-span-covered-parking-abu-dhabi-02",
+      "alt": "K-Span arched covered parking structure in Abu Dhabi"
+    },
+    {
+      "src": "03-brochure/embedded-images/p36-39-page-art.jpg",
+      "crop": [
+        45,
+        300,
+        750,
+        440
+      ],
+      "out": "about/carpentry-workshop-musaffah-01",
+      "alt": "Gulf Eagle Contracting in-house carpentry workshop with timber and machinery"
+    },
+    {
+      "src": "03-brochure/embedded-images/p37-40-page-art.jpg",
+      "crop": [
+        144,
+        420,
+        441,
+        690
+      ],
+      "out": "about/carpentry-facility-musaffah-02",
+      "alt": "Stacked timber in the in-house carpentry facility in Musaffah, Abu Dhabi"
+    },
+    {
+      "src": "01-originals/slides/civil.jpg",
+      "out": "services/civil-construction-site",
+      "alt": "Civil construction site with heavy equipment"
+    },
+    {
+      "src": "01-originals/slides/metal.jpg",
+      "out": "services/metal-structure-workshop",
+      "alt": "Metal fabrication workshop"
+    },
+    {
+      "src": "01-originals/slides/caravan.jpg",
+      "out": "services/caravans-manufacturing-yard",
+      "alt": "Caravans manufacturing yard"
+    },
+    {
+      "src": "01-originals/slides/mep.jpg",
+      "out": "services/mep-services-installation",
+      "alt": "MEP services installation area"
+    },
+    {
+      "src": "02-web-ready/hero-01-site-team.webp",
+      "out": "site/banner-site-team",
+      "alt": "Site manager and engineer in hard hats discussing a construction project",
+      "note": "Retouched/upscaled pack image, approved for use by the client on 2026-12-11"
+    },
+    {
+      "src": "02-web-ready/hero-02-engineer-tablet.webp",
+      "out": "site/banner-engineer-tablet",
+      "alt": "Smiling engineer reviewing plans on a tablet at a construction site",
+      "note": "Retouched/upscaled pack image, approved for use by the client on 2026-12-11"
+    },
+    {
+      "src": "02-web-ready/hero-03-waterfront.webp",
+      "out": "site/banner-waterfront",
+      "alt": "Two engineers in high-visibility vests reviewing drawings at a waterfront site",
+      "note": "Retouched/upscaled pack image, approved for use by the client on 2026-12-11"
+    },
+    {
+      "src": "02-web-ready/hero-04-plans-and-framing.webp",
+      "out": "site/banner-plans-framing",
+      "alt": "Engineers reviewing plans beside a timber-framed building",
+      "note": "Retouched/upscaled pack image, approved for use by the client on 2026-12-11"
+    },
+    {
+      "src": "02-web-ready/service-civil-construction.webp",
+      "out": "site/service-civil-construction",
+      "alt": "Completed villa compound with covered parking in Abu Dhabi",
+      "note": "Retouched/upscaled pack image, approved for use by the client on 2026-12-11"
+    },
+    {
+      "src": "02-web-ready/service-metal-workshop.webp",
+      "out": "site/service-metal-workshop",
+      "alt": "Insulated metal panels being fabricated in the GEC workshop",
+      "note": "Retouched/upscaled pack image, approved for use by the client on 2026-12-11"
+    },
+    {
+      "src": "02-web-ready/service-caravan.webp",
+      "out": "site/service-caravan",
+      "alt": "Aluminium-clad caravan trailer manufactured by Gulf Eagle",
+      "note": "Retouched/upscaled pack image, approved for use by the client on 2026-12-11"
+    },
+    {
+      "src": "02-web-ready/service-mep-parking.webp",
+      "out": "site/service-mep-parking",
+      "alt": "Basement car park with fire-fighting and MEP services installed",
+      "note": "Retouched/upscaled pack image, approved for use by the client on 2026-12-11"
+    },
+    {
+      "src": "02-web-ready/tile-tower.webp",
+      "out": "site/tile-tower",
+      "alt": "Glass and white-panel residential tower in Abu Dhabi",
+      "note": "Retouched/upscaled pack image, approved for use by the client on 2026-12-11"
+    },
+    {
+      "src": "02-web-ready/tile-villas.webp",
+      "out": "site/tile-villas",
+      "alt": "Row of arched-window villas in an Abu Dhabi compound",
+      "note": "Retouched/upscaled pack image, approved for use by the client on 2026-12-11"
+    },
+    {
+      "src": "02-web-ready/tile-covered-parking.webp",
+      "out": "site/tile-covered-parking",
+      "alt": "Steel covered car parking structure over parked cars",
+      "note": "Retouched/upscaled pack image, approved for use by the client on 2026-12-11"
+    },
+    {
+      "src": "02-web-ready/tile-mep-equipment.webp",
+      "out": "site/tile-mep-equipment",
+      "alt": "Pump, pipework and control panels of a mechanical plant room",
+      "note": "Retouched/upscaled pack image, approved for use by the client on 2026-12-11"
+    }
+  ]
+}

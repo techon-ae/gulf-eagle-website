@@ -1,0 +1,49 @@
+{
+  "name": "gulf-eagle-website",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "images": "tsx scripts/process-images.ts",
+    "typecheck": "tsc --noEmit",
+    "seed:build": "tsx scripts/build-project-seed.ts",
+    "brand": "tsx scripts/make-brand-assets.ts",
+    "seed": "node --env-file-if-exists=.env.local --conditions=react-server --import tsx scripts/seed.ts"
+  },
+  "dependencies": {
+    "@dnd-kit/core": "^6.3.1",
+    "@dnd-kit/sortable": "^10.0.0",
+    "@dnd-kit/utilities": "^3.2.2",
+    "@hookform/resolvers": "^7.0.13",
+    "@tiptap/pm": "^3.35.2",
+    "@tiptap/react": "^3.35.2",
+    "@tiptap/starter-kit": "^3.35.2",
+    "bcryptjs": "^3.0.3",
+    "cloudinary": "^2.11.0",
+    "mongoose": "^9.13.4",
+    "next": "16.5.1",
+    "next-auth": "^5.0.0-beta.32",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-hook-form": "^7.93.0",
+    "sanitize-html": "^2.18.2",
+    "server-only": "^0.0.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@types/sanitize-html": "^2.16.2",
+    "eslint": "^10",
+    "eslint-config-next": "16.5.1",
+    "sharp": "^0.35.6",
+    "tailwindcss": "4.3.3",
+    "tsx": "^4.23.15",
+    "typescript": "^5"
+  }
+}
