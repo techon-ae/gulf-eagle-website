@@ -36,7 +36,7 @@ export function WhatWeDo() {
           <h3 className="mt-8 text-3xl font-bold">Why work with us!</h3>
           <Bullets
             items={[
-              "ISO 9001 certified quality system",
+              "Documented quality management system",
               "In-house steel, caravan and carpentry facilities",
               "A safety culture that targets zero lost hours",
               "For all your construction needs",

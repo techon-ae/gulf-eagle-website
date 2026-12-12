@@ -3,7 +3,7 @@ import { PillLink, SquareArrow, TextLink } from "@/components/ui/Button";
 import { SiteImage } from "@/components/ui/SiteImage";
 import { getStats } from "@/lib/data/settings";
 
-/** Hero facts come from Admin > Settings (defaults: 1994 / 80+ / ISO 9001). */
+/** Hero facts come from Admin > Settings (defaults: 1994 / 80+ / 4 divisions). */
 export async function Hero() {
   const facts = await getStats();
   return (

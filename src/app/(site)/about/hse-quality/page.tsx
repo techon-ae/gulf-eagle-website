@@ -8,7 +8,7 @@ import { pageMetadata } from "@/lib/seo";
 export const metadata: Metadata = pageMetadata({
   title: "HSE & Quality Policy",
   description:
-    "Gulf Eagle Contracting's ISO 9001 quality policy and health and safety policy: zero lost hours to injuries, induction training and annual review.",
+    "Gulf Eagle Contracting's quality policy and health and safety policy: zero lost hours to injuries, induction training and annual review.",
   path: "/about/hse-quality",
 });
 
@@ -48,7 +48,7 @@ export default function QualityPage() {
       <PageHeader
         eyebrow="HSE & Quality"
         title="Quality and safety on every site"
-        intro="An ISO 9001 quality management system and a safety culture that targets zero lost hours to injuries."
+        intro="A documented quality management system and a safety culture that targets zero lost hours to injuries."
         image="site-banner-site-team"
         imagePosition="50% 30%"
       />

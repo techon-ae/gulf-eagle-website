@@ -15,7 +15,7 @@ export const home = {
   projectsTitle: ["Proven results across", "the United Arab Emirates"],
   whyTitle: "Why clients trust GULF EAGLE CONTRACTING CO.?",
   whyIntro:
-    "Three decades of delivery for military, government and private clients, backed by an ISO 9001 quality system, in-house steel, caravan and carpentry facilities, and a safety culture that targets zero lost hours to injuries.",
+    "Three decades of delivery for military, government and private clients, backed by a documented quality system, in-house steel, caravan and carpentry facilities, and a safety culture that targets zero lost hours to injuries.",
   why: [
     {
       title: "30+ years of construction experience",
@@ -26,7 +26,7 @@ export const home = {
       body: "Complex projects delivered on schedule and within budget, from design and planning through execution, monitoring and handover.",
     },
     {
-      title: "ISO 9001 certified quality",
+      title: "Documented quality management",
       body: "A documented quality management system with internal audits and bi-annual management reviews, applied on every site and in every office.",
     },
     {
@@ -46,6 +46,38 @@ export const about = {
   ],
   mission:
     "To build excellence through partnership with our clients, consultants and the government, delivering to the highest quality and safety standards, on time and within budget.",
+  missionMore:
+    "Our success is rooted in continuous investment in innovation, technology, equipment and technical improvement. We are dedicated to giving our employees rewarding careers and growth, and we are devoted to their safety, health, job security and family welfare.",
+  principles: [
+    {
+      title: "Strength and stability",
+      body: "Our management is dedicated to its people. Staff are developed and promoted from within, and their average years with the company set a high standard for the industry. We have grown as a general building contractor purely through that growth.",
+    },
+    {
+      title: "Service delivery",
+      body: "We offer a wide range of construction delivery options. Our project managers are cross-trained in all construction services and can be called on at any stage of a project to support decisions.",
+    },
+    {
+      title: "Philosophy",
+      body: "Since the start we have aimed for the highest level of service in design and construction: meeting legal and regulatory requirements, delivering to each contract's specifications and timeframe, and reviewing our policy, objectives and targets.",
+    },
+    {
+      title: "Scope of work",
+      body: "Our quality management system covers construction, electromechanical and steel structure services. It is there to meet client and regulatory requirements consistently and to keep improving.",
+    },
+    {
+      title: "Dedication",
+      body: "Our people are the reason for our reputation in the UAE and our list of clients. Our rule of conduct since the beginning has been to stay cost-efficient and reliable.",
+    },
+    {
+      title: "Strategic planning",
+      body: "We can adapt and respond quickly to demanding markets. Infrastructure has been a catalyst for development that improves life in the UAE, and we play our part in changing its landscape.",
+    },
+    {
+      title: "Specialised construction",
+      body: "A broad range of specialist services gives depth to our construction management, supporting quality, continuity and efficiency on every project.",
+    },
+  ],
   values: [
     "Integrity",
     "Customer satisfaction",
@@ -90,7 +122,7 @@ export const quality = {
   qualityPolicy: [
     "Gulf Eagle Contracting provides construction engineering solutions: design, engineering, procurement, construction and commissioning of civil, mechanical, electrical and instrumentation projects, including steel structures and piping fabrication and installation, for military, commercial, government and private clients.",
     "We make sure every project is executed in line with its contract specifications, drawings and schedule, and in full compliance with legal requirements.",
-    "Our quality management system follows ISO 9001. It is maintained through internal audits and reviewed by management twice a year so that it stays effective and keeps improving.",
+    "Our quality management system is documented. It is maintained through internal audits and reviewed by management twice a year so that it stays effective and keeps improving.",
     "This policy is communicated to every employee and displayed in our offices and on our sites.",
   ],
   safetyPolicy: [
@@ -147,6 +179,7 @@ export const services: Service[] = [
           "Tower buildings",
           "Residential and commercial buildings",
           "Villa compounds and hotels",
+          "Luxury villa interiors",
           "Military camps and structures",
           "Protective structures",
           "Roads, streets and related works",

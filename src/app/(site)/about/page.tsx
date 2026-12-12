@@ -55,7 +55,20 @@ export default function AboutPage() {
             </h2>
           </div>
           <p className="max-w-5xl text-2xl leading-[1.55] sm:text-3xl lg:text-[2.25rem]">{about.mission}</p>
+          <p className="mt-8 max-w-4xl text-lg leading-relaxed text-muted">{about.missionMore}</p>
         </div>
+      </section>
+
+      <section aria-labelledby="principles-heading" className="container-site py-16 lg:py-24">
+        <SectionTitle id="principles-heading" lines="What drives us" />
+        <dl className="mt-10 border-t-2 border-ink">
+          {about.principles.map((p) => (
+            <div key={p.title} className="grid gap-3 border-b border-ink/15 py-7 md:grid-cols-[minmax(0,360px)_1fr] md:gap-10">
+              <dt className="font-display text-2xl font-bold">{p.title}</dt>
+              <dd className="max-w-3xl text-[1.0625rem] leading-relaxed text-muted">{p.body}</dd>
+            </div>
+          ))}
+        </dl>
       </section>
 
       <section aria-labelledby="values-heading" className="container-site grid gap-12 py-16 lg:grid-cols-2 lg:py-24">

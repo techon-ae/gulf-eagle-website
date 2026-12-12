@@ -55,6 +55,8 @@ export async function Footer() {
             <address className="mt-6 text-sm leading-relaxed text-white/70 not-italic">
               {company.tagline}
               <br />
+              {company.streetAddress}
+              <br />
               {company.poBox}, {company.city}, {company.country}
             </address>
             <a href={file.href} download className="mt-6 inline-flex items-center gap-2 text-sm underline underline-offset-4 hover:text-brand">

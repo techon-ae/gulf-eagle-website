@@ -68,7 +68,7 @@ export default function ContactPage() {
       <div className="container-site grid gap-6 pb-10 md:grid-cols-2">
         <OfficeCard
           title="Abu Dhabi Office"
-          lines={[company.streetAddress ?? company.poBox, `${company.city}, ${company.country}`]}
+          lines={[...(company.streetAddress ? [company.streetAddress] : []), company.poBox, `${company.city}, ${company.country}`]}
           phone={company.phone}
           phoneHref={company.phoneHref}
           fax={company.fax}

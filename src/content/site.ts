@@ -9,7 +9,7 @@ export const company = {
   shortName: "Gulf Eagle Contracting",
   arabicName: "نسر الخليج للمقاولات",
   foundingYear: 1994,
-  tagline: "Building the future with excellence",
+  tagline: "Your Professional Construction Partner",
   phone: "+971 2 449 1300",
   phoneHref: "tel:+97124491300",
   fax: "+971 2 444 8858",
@@ -18,8 +18,8 @@ export const company = {
   city: "Abu Dhabi",
   country: "United Arab Emirates",
   countryCode: "AE",
-  // TODO: street address and map location from GEC.
-  streetAddress: null as string | null,
+  // From the certificates printed in the brochure (2014). TODO: confirm with GEC, and add the map location.
+  streetAddress: "Mezzanine Floor, Ali Gaith Al Suwaidi Building, Muroor Road" as string | null,
   mapEmbedUrl: null as string | null,
   factory: {
     name: "ICAD Factory",

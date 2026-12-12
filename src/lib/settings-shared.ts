@@ -12,7 +12,7 @@ export const SETTING_KEYS = { stats: "stats", brochure: "brochure", services: "s
 export const DEFAULT_STATS: Stat[] = [
   { value: "1994", label: "Founded in Abu Dhabi" },
   { value: "80+", label: "Projects in our record" },
-  { value: "ISO", label: "9001 certified quality" },
+  { value: "4", label: "Core construction divisions" },
 ];
 
 export const DEFAULT_BROCHURE: BrochureSetting = { href: "/brochure/gec-brochure.pdf", size: "3.8 MB" };
