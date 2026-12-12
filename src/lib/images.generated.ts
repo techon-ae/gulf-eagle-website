@@ -291,88 +291,88 @@ export const images = {
   },
   "site-banner-site-team": {
     "src": "/images/site/banner-site-team.webp",
-    "width": 2170,
-    "height": 725,
-    "alt": "Site manager and engineer in hard hats discussing a construction project",
-    "blurDataURL": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAADQAQCdASoKAAMAA4BaJZQCdADdHvSw4AD+Cdtbx/55yWpVxgh/Qa9z1uO7qrFlB0n4APkhbhdAAA=="
+    "width": 2000,
+    "height": 1333,
+    "alt": "Site team lined up for a briefing on a concrete slab",
+    "blurDataURL": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAACwAQCdASoKAAcAA4BaJaQAAuUxCJoAAPZFewbabIbs6QEtxHIexP5GNaTFsfS9QAA="
   },
   "site-banner-engineer-tablet": {
     "src": "/images/site/banner-engineer-tablet.webp",
-    "width": 2170,
-    "height": 725,
-    "alt": "Smiling engineer reviewing plans on a tablet at a construction site",
-    "blurDataURL": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAADQAQCdASoKAAMAA4BaJQBWACPw3B2tgAD+6upWminDwwImZ5cfBtKJO+ETZeBis9wAAA=="
+    "width": 2000,
+    "height": 1333,
+    "alt": "Two site engineers in white hard hats reviewing notes",
+    "blurDataURL": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADQAQCdASoKAAcAA4BaJZACdADbqzW8wAD8L5sh/BQ7bZHjPZbkToMJVg6VEbAs2UFOP3Vn0esPsgchp0qrIPJ+dBPNiwg+XIRmC7Xr7jwAAA=="
   },
   "site-banner-waterfront": {
     "src": "/images/site/banner-waterfront.webp",
-    "width": 2170,
-    "height": 725,
-    "alt": "Two engineers in high-visibility vests reviewing drawings at a waterfront site",
-    "blurDataURL": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAACwAQCdASoKAAMAA4BaJaACdADdE5HYAP4D9zI1l6oJiMfF4TDUC2sAagndc6fjFVfxPt+sciPhVIAA"
+    "width": 2000,
+    "height": 1500,
+    "alt": "Engineers discussing works beside scaffolding",
+    "blurDataURL": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADwAQCdASoKAAgAA4BaJQBOgBu20zoB99QA/kDl7jCRw+P6+XDe4drxfz3TPl2bRI6q+WQhjlh1DQZbvSXS3jKHogAAAA=="
   },
   "site-banner-plans-framing": {
     "src": "/images/site/banner-plans-framing.webp",
-    "width": 2170,
-    "height": 725,
-    "alt": "Engineers reviewing plans beside a timber-framed building",
-    "blurDataURL": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAACwAQCdASoKAAMAA4BaJaACdADcEUTgAP7FGzlZs2Uf/h/qgKrFqhTBb+vgYiOuQ0B++Q44m+hYAAAA"
+    "width": 2000,
+    "height": 1328,
+    "alt": "Worker walking across a reinforcement steel grid",
+    "blurDataURL": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAADQAQCdASoKAAcAA4BaJZwAApyW9VjEAAD9vRTnvGDSnwA9wvlWiL114xb8BJGOAAA="
   },
   "site-service-civil-construction": {
     "src": "/images/site/service-civil-construction.webp",
-    "width": 1535,
-    "height": 1025,
-    "alt": "Completed villa compound with covered parking in Abu Dhabi",
-    "blurDataURL": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAABQAgCdASoKAAcAA4BaJZgCdH8AGER6jmKthAAA/ueQnBufSQx4dwmhVybdxD8DkFKKQ8CsYfAhiXrtrR6JC9KIAAA="
+    "width": 2000,
+    "height": 1333,
+    "alt": "Construction workers fixing reinforcement steel",
+    "blurDataURL": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAADQAQCdASoKAAcAA4BaJZQAAsaQ/yc8AAD+4jo4JuNBnJ9DlqmLsY1D2h51c/MwPInHrG5Z+IhWtW2AAAA="
   },
   "site-service-metal-workshop": {
     "src": "/images/site/service-metal-workshop.webp",
-    "width": 1535,
-    "height": 1025,
-    "alt": "Insulated metal panels being fabricated in the GEC workshop",
-    "blurDataURL": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAADQAQCdASoKAAcAA4BaJYgCdADccX4sAADiB7toGw4pr5XyrkMDcHepoRyTiYNjnoyWK1X8k9CxOWWCnjSwOAAA"
+    "width": 2000,
+    "height": 1333,
+    "alt": "Welder joining steel with bright sparks",
+    "blurDataURL": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAACQAQCdASoKAAcAA4BaJQBOgBsywWgA/vMIzwKrDiDdH5dYrVemMeQ/WRrj0oT0ywhxUS0nti7AkBvspr9mopmiYGVwCbgal7G2ygAA"
   },
   "site-service-caravan": {
     "src": "/images/site/service-caravan.webp",
-    "width": 1535,
-    "height": 1025,
-    "alt": "Aluminium-clad caravan trailer manufactured by Gulf Eagle",
-    "blurDataURL": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAADQAQCdASoKAAcAA4BaJZwAApxtx5WcAAD+VfYBkJE3YSWgNPoo/qkrTQQjHVJZYHoAAA=="
+    "width": 2000,
+    "height": 1500,
+    "alt": "Portable cabin on a site below a rocky mountain",
+    "blurDataURL": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAADwAQCdASoKAAgAA4BaJQBOgCFsipdcTAAA/un91su++EQIiF3gbzyeGscx3awCivPANxDDDaIX1AAA"
   },
   "site-service-mep-parking": {
     "src": "/images/site/service-mep-parking.webp",
-    "width": 1535,
-    "height": 1025,
-    "alt": "Basement car park with fire-fighting and MEP services installed",
-    "blurDataURL": "data:image/webp;base64,UklGRjoAAABXRUJQVlA4IC4AAACwAQCdASoKAAcAA4BaJZQC7ADWLO6oAMs6/t4Ri9Ql69wiUQsMR+leHu6gQGAA"
+    "width": 2000,
+    "height": 1500,
+    "alt": "Technician testing wiring in an electrical panel",
+    "blurDataURL": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADwAQCdASoKAAgAA4BaJYwC7AEQEryKtiAA/oTCon3yrWUw088PwMmN7ywBEjrad5MQWxT2tj/B1ZTVeF0gy5wJ/ADRqMcMsKJh4AAA"
   },
   "site-tile-tower": {
     "src": "/images/site/tile-tower.webp",
-    "width": 2032,
-    "height": 774,
-    "alt": "Glass and white-panel residential tower in Abu Dhabi",
-    "blurDataURL": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAADQAQCdASoKAAQAA4BaJQBOgCIfIbuEgAD+BZkPF5zBr0k7wnJVmj38ElUOQF/l+iQ0ahEAAAA="
+    "width": 2000,
+    "height": 1328,
+    "alt": "Tower cranes against an evening sky",
+    "blurDataURL": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAADwAQCdASoKAAcAA4BaJYgCdH8AFZ2i9XgA/kEDaR2MpJXd3sMthiWJu9WA1mqYTx6ac9q6CaBypttxBNZMAAAA"
   },
   "site-tile-villas": {
     "src": "/images/site/tile-villas.webp",
-    "width": 2032,
-    "height": 774,
-    "alt": "Row of arched-window villas in an Abu Dhabi compound",
-    "blurDataURL": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAADwAQCdASoKAAQAA4BaJYwCdAEPDo67KQAA/rHngxGVrfURlaSEDUlBDwuZhFAgv8mWZAAA"
+    "width": 2000,
+    "height": 1667,
+    "alt": "Modern white villa with a swimming pool",
+    "blurDataURL": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAwAgCdASoKAAgAA4BaJbACdEf/gexRY75YAAD94nHlAHK5xsBif0ZaIIuIqGRdyZVd4wkeOLjhQfCs3VqmiXHdXlYT2J6BXQNrMMYrKj/sayLAAAA="
   },
   "site-tile-covered-parking": {
     "src": "/images/site/tile-covered-parking.webp",
-    "width": 2032,
-    "height": 774,
-    "alt": "Steel covered car parking structure over parked cars",
-    "blurDataURL": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAACQAQCdASoKAAQAA4BaJZwAAlvtq8AA/qaHkTUHS4chWZPu7pk83PdxOPu1QFhg/bmQAA=="
+    "width": 2000,
+    "height": 1125,
+    "alt": "Steel roof structure against the sky",
+    "blurDataURL": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAAAwAgCdASoKAAYAA4BaJZQCdAYrJ2tnk7f1gAD94TgokejgtI3I7YsAFSUXvGZUvParKjLnb6mw6FdBwwUb7EgbEAA="
   },
   "site-tile-mep-equipment": {
     "src": "/images/site/tile-mep-equipment.webp",
-    "width": 2032,
-    "height": 774,
-    "alt": "Pump, pipework and control panels of a mechanical plant room",
-    "blurDataURL": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAADQAQCdASoKAAQAA4BaJZgAAvact1KeAAD8/fT7ts/O5+LFrYxItltH4TIMj8D7v/DiqAAA"
-  }
+    "width": 2000,
+    "height": 1335,
+    "alt": "Electrician in a hard hat installing wiring",
+    "blurDataURL": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAADwAQCdASoKAAcAA4BaJZACdADdqgJwBYAA/nizEfs3eBIpWQUl90pyBBln6f7KaamU+wJTeTCuwRAAAAA="
+  },
 } as const satisfies Record<string, SiteImage>;
 
 export type ImageKey = keyof typeof images;

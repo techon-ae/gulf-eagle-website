@@ -15,10 +15,10 @@ import type { ImageKey } from "@/lib/images.generated";
 import { pageMetadata } from "@/lib/seo";
 
 const scopePhotos: Record<string, ImageKey> = {
-  "civil-construction": "site-service-civil-construction",
-  "metal-structure": "projects-k-span-construction-01",
-  "caravans-manufacturing": "services-caravans-porta-cabins-row",
-  "mep-services": "site-service-mep-parking",
+  "civil-construction": "site-banner-waterfront",
+  "metal-structure": "site-tile-covered-parking",
+  "caravans-manufacturing": "site-service-caravan",
+  "mep-services": "site-tile-mep-equipment",
 };
 
 export const metadata: Metadata = pageMetadata({

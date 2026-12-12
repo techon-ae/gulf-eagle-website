@@ -319,76 +319,76 @@
       "alt": "MEP services installation area"
     },
     {
-      "src": "02-web-ready/hero-01-site-team.webp",
+      "src": "../../stock/site-briefing.jpg",
       "out": "site/banner-site-team",
-      "alt": "Site manager and engineer in hard hats discussing a construction project",
-      "note": "Retouched/upscaled pack image, approved for use by the client on 2026-12-11"
+      "alt": "Site team lined up for a briefing on a concrete slab"
     },
     {
-      "src": "02-web-ready/hero-02-engineer-tablet.webp",
+      "src": "../../stock/engineers-checklist.jpg",
       "out": "site/banner-engineer-tablet",
-      "alt": "Smiling engineer reviewing plans on a tablet at a construction site",
-      "note": "Retouched/upscaled pack image, approved for use by the client on 2026-12-11"
+      "alt": "Two site engineers in white hard hats reviewing notes"
     },
     {
-      "src": "02-web-ready/hero-03-waterfront.webp",
+      "src": "../../stock/engineers-scaffolding.jpg",
       "out": "site/banner-waterfront",
-      "alt": "Two engineers in high-visibility vests reviewing drawings at a waterfront site",
-      "note": "Retouched/upscaled pack image, approved for use by the client on 2026-12-11"
+      "alt": "Engineers discussing works beside scaffolding"
     },
     {
-      "src": "02-web-ready/hero-04-plans-and-framing.webp",
+      "src": "../../stock/rebar-grid.jpg",
       "out": "site/banner-plans-framing",
-      "alt": "Engineers reviewing plans beside a timber-framed building",
-      "note": "Retouched/upscaled pack image, approved for use by the client on 2026-12-11"
+      "alt": "Worker walking across a reinforcement steel grid"
     },
     {
-      "src": "02-web-ready/service-civil-construction.webp",
+      "src": "../../stock/site-workers-rebar.jpg",
       "out": "site/service-civil-construction",
-      "alt": "Completed villa compound with covered parking in Abu Dhabi",
-      "note": "Retouched/upscaled pack image, approved for use by the client on 2026-12-11"
+      "alt": "Construction workers fixing reinforcement steel"
     },
     {
-      "src": "02-web-ready/service-metal-workshop.webp",
+      "src": "../../stock/welding.jpg",
       "out": "site/service-metal-workshop",
-      "alt": "Insulated metal panels being fabricated in the GEC workshop",
-      "note": "Retouched/upscaled pack image, approved for use by the client on 2026-12-11"
+      "alt": "Welder joining steel with bright sparks"
     },
     {
-      "src": "02-web-ready/service-caravan.webp",
+      "src": "../../stock/portable-cabin.jpg",
       "out": "site/service-caravan",
-      "alt": "Aluminium-clad caravan trailer manufactured by Gulf Eagle",
-      "note": "Retouched/upscaled pack image, approved for use by the client on 2026-12-11"
+      "alt": "Portable cabin on a site below a rocky mountain",
+      "crop": [
+        0,
+        1500,
+        2400,
+        1800
+      ]
     },
     {
-      "src": "02-web-ready/service-mep-parking.webp",
+      "src": "../../stock/electrical-panel.jpg",
       "out": "site/service-mep-parking",
-      "alt": "Basement car park with fire-fighting and MEP services installed",
-      "note": "Retouched/upscaled pack image, approved for use by the client on 2026-12-11"
+      "alt": "Technician testing wiring in an electrical panel"
     },
     {
-      "src": "02-web-ready/tile-tower.webp",
+      "src": "../../stock/tower-cranes.jpg",
       "out": "site/tile-tower",
-      "alt": "Glass and white-panel residential tower in Abu Dhabi",
-      "note": "Retouched/upscaled pack image, approved for use by the client on 2026-12-11"
+      "alt": "Tower cranes against an evening sky"
     },
     {
-      "src": "02-web-ready/tile-villas.webp",
+      "src": "../../stock/villa.jpg",
       "out": "site/tile-villas",
-      "alt": "Row of arched-window villas in an Abu Dhabi compound",
-      "note": "Retouched/upscaled pack image, approved for use by the client on 2026-12-11"
+      "alt": "Modern white villa with a swimming pool",
+      "crop": [
+        0,
+        500,
+        2400,
+        2000
+      ]
     },
     {
-      "src": "02-web-ready/tile-covered-parking.webp",
+      "src": "../../stock/steel-roof.jpg",
       "out": "site/tile-covered-parking",
-      "alt": "Steel covered car parking structure over parked cars",
-      "note": "Retouched/upscaled pack image, approved for use by the client on 2026-12-11"
+      "alt": "Steel roof structure against the sky"
     },
     {
-      "src": "02-web-ready/tile-mep-equipment.webp",
+      "src": "../../stock/electrician.jpg",
       "out": "site/tile-mep-equipment",
-      "alt": "Pump, pipework and control panels of a mechanical plant room",
-      "note": "Retouched/upscaled pack image, approved for use by the client on 2026-12-11"
+      "alt": "Electrician in a hard hat installing wiring"
     },
     {
       "src": "../../stock/site-workers-rebar.jpg",

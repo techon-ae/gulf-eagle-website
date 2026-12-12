@@ -139,3 +139,9 @@ From Unsplash (Unsplash License). Generic construction scenes, **not Gulf Eagle 
 | site-briefing.jpg | https://images.unsplash.com/photo-1541888946425-d81bb19240f5 |
 | rebar-grid.jpg | https://images.unsplash.com/photo-1768677903496-becc4be07258 |
 | tower-cranes.jpg | https://images.unsplash.com/photo-1575230167650-dce335edc7f4 |
+| welding.jpg | https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1 |
+| portable-cabin.jpg | https://images.unsplash.com/photo-1792921476817-4637447e560a |
+| electrical-panel.jpg | https://images.unsplash.com/photo-1758101755915-462eddc23f57 |
+| villa.jpg | https://images.unsplash.com/photo-1602343168117-bb8ffe3e2e9f |
+| steel-roof.jpg | https://images.unsplash.com/photo-1509024368907-57294758cfc5 |
+| electrician.jpg | https://images.unsplash.com/photo-1621905251189-08b45d6a269e |

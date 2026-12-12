@@ -164,3 +164,10 @@
     @apply font-semibold text-ink;
   }
 }
+
+/* Headline lines on /dive slide up on each chapter change. */
+@keyframes dive-rise {
+  from {
+    transform: translateY(100%);
+  }
+}

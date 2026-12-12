@@ -2,16 +2,7 @@ import Link from "next/link";
 import { ArrowUpRight } from "@/components/ui/icons";
 import { SiteImage } from "@/components/ui/SiteImage";
 import { getServices } from "@/lib/data/settings";
-import type { ImageKey } from "@/lib/images.generated";
 import { CtaStrip } from "./shared";
-
-/** Real GEC photos chosen to fill a wide card; the service's own image is the fallback. */
-const photos: Record<string, ImageKey> = {
-  "civil-construction": "projects-office-tower-abu-dhabi-01",
-  "metal-structure": "services-metal-structure-steel-frame",
-  "caravans-manufacturing": "services-caravans-two-storey-cabins",
-  "mep-services": "site-service-mep-parking",
-};
 
 export async function ServiceCards() {
   const services = await getServices();
@@ -32,7 +23,7 @@ export async function ServiceCards() {
           >
             <div className="relative aspect-[4/3] overflow-hidden border-b-4 border-brand">
               <SiteImage
-                name={photos[s.slug] ?? s.image}
+                name={s.image}
                 fill
                 sizes="(min-width: 1024px) 330px, (min-width: 640px) 50vw, 100vw"
                 className="object-cover transition-transform duration-500 group-hover:scale-105"
