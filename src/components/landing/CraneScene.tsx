@@ -21,7 +21,7 @@ const GROUND = 0.48; // Top edge of the dark panel, where the truck stands.
  * The truck turning from front to side: frames cut from a turntable video, each
  * 1200 x 586 with the tyres on the bottom edge. The last one is the side view.
  */
-const FRAMES = Array.from({ length: 30 }, (_, i) => `/images/story/turn/${String(i).padStart(2, "0")}.webp`);
+const FRAMES = Array.from({ length: 30 }, (_, i) => `/images/story/turn/${String(i).padStart(2, "0")}.webp?v=3`);
 /* How much the picture changes from frame to frame, to play the turn at an even speed. */
 const CHANGE = [2.5, 3.4, 6.7, 12.2, 16.1, 15.5, 20.2, 21.5, 19.5, 22.6, 19.1, 22.2, 19.1, 22.2, 20, 22.3, 22.5, 19.9, 22.6, 20.3, 23.6, 20, 23.5, 21.3, 27, 24.7, 20.7, 21.2, 17];
 const TRAVEL = CHANGE.reduce((sum, change) => [...sum, sum[sum.length - 1] + change], [0]);
