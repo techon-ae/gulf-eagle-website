@@ -48,6 +48,7 @@ export function CraneScene({ art, services, facts }: Props) {
   const city = useRef<HTMLDivElement>(null);
   const tarmac = useRef<HTMLDivElement>(null);
   const crane = useRef<HTMLDivElement>(null);
+  const farCrane = useRef<HTMLDivElement>(null);
   const word = useRef<HTMLDivElement>(null);
   const load = useRef<HTMLDivElement>(null);
   const sling = useRef<SVGSVGElement>(null);
@@ -66,13 +67,13 @@ export function CraneScene({ art, services, facts }: Props) {
     const section = root.current!;
     if (!window.matchMedia("(prefers-reduced-motion: no-preference) and (min-height: 560px)").matches) return;
     section.dataset.story = "on";
-    const moving = [skyline, road, crane, word, load, sling, hoist, cable, trolley, truck, extras, panel, track, ticker].flatMap((r) => r.current ?? []);
+    const moving = [skyline, road, crane, farCrane, word, load, sling, hoist, cable, trolley, truck, extras, panel, track, ticker].flatMap((r) => r.current ?? []);
     const original = moving.map((el) => el.getAttribute("style") ?? "");
     const counters = numbers.current.flatMap((el) => el ?? []);
     const finals = counters.map((el) => el.textContent ?? "");
 
     /* Each moving layer goes to the graphics card, so scrolling does not repaint it. */
-    for (const el of [skyline, crane, truck, panel, track, ticker]) el.current!.style.willChange = "transform";
+    for (const el of [skyline, crane, farCrane, truck, panel, track, ticker]) el.current!.style.willChange = "transform";
 
     /*
      * Driving runs on its own clock, not on the scroll, so it stays steady however
@@ -174,6 +175,7 @@ export function CraneScene({ art, services, facts }: Props) {
       skyline.current!.style.opacity = "1";
       skyline.current!.style.transform = `translateY(${sunk}px)`;
       road.current!.style.transform = `translateY(${sunk}px)`;
+      if (farCrane.current) farCrane.current.style.transform = `translate(${-passed * W * 0.3}px, ${sunk}px)`;
       road.current!.style.opacity = `${Math.min(1, rise * 5)}`;
 
       /*
@@ -259,6 +261,13 @@ export function CraneScene({ art, services, facts }: Props) {
       <div className="group-data-[story=on]:sticky group-data-[story=on]:top-20 group-data-[story=on]:h-[calc(100svh-5rem)] group-data-[story=on]:overflow-hidden lg:group-data-[story=on]:top-[124px] lg:group-data-[story=on]:h-[calc(100svh-124px)]">
         <div ref={stage} aria-hidden="true" className="relative isolate h-[560px] overflow-hidden group-data-[story=on]:h-full lg:h-[660px]">
           <Sky />
+
+          {/* A second crane far off: smaller, paler and facing the other way. */}
+          {art.crane && (
+            <div ref={farCrane} className="absolute bottom-[52%] left-[3%] hidden aspect-[2/3] h-[40%] opacity-20 sm:block">
+              <Image src={art.crane} alt="" fill unoptimized className="-scale-x-100 object-contain object-top" />
+            </div>
+          )}
 
           {/* Crane, its mast just right of the name. */}
           <div ref={crane} className="absolute top-0 h-[218%] w-0" style={{ left: "calc(50% + max(var(--e) * 2.4, var(--e) * 2.06 + 34px))" }}>
