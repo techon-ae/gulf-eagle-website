@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { ChairmanQuote } from "@/components/home/ChairmanQuote";
 import { ContactSection } from "@/components/home/ContactSection";
 import { CraneStory } from "@/components/landing/CraneStory";
+import { Loader } from "@/components/landing/Loader";
 import { ProcessSteps } from "@/components/landing/ProcessSteps";
 import { ProjectRows } from "@/components/landing/ProjectRows";
 import { ServiceCards } from "@/components/landing/ServiceCards";
@@ -31,6 +32,7 @@ export default async function HomePage() {
   const services = await getServices();
   return (
     <div className="font-figma">
+      <Loader />
       <CraneStory />
       <ServiceCards />
       <WhatWeDo />

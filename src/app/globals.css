@@ -201,20 +201,19 @@
   }
 }
 
-@keyframes flap {
-  from {
-    scale: 1 1;
-  }
+/* If the script never runs to the end, the loading screen still goes. */
+@keyframes loader-out {
   to {
-    scale: 0.9 -0.5;
+    visibility: hidden;
   }
 }
 
-@keyframes bob {
+@keyframes logo-in {
   from {
-    translate: 0 -8px;
+    clip-path: inset(0 100% 0 0);
+    translate: -24px 0;
   }
   to {
-    translate: 0 8px;
+    clip-path: inset(0 0 0 0);
   }
 }

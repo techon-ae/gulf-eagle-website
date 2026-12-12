@@ -14,7 +14,7 @@ type Props = {
   facts: { value: string; label: string }[];
 };
 
-const JIB = 0.226; // Height of the crane's jib, as a share of the stage.
+const JIB = 0.246; // Height of the crane's jib, as a share of the stage.
 const BLOCK_TOP = 0.52;
 const GROUND = 0.54; // Top edge of the dark panel, where the truck stands.
 /*
@@ -152,7 +152,7 @@ export function CraneScene({ art, services, facts }: Props) {
       const x = (W / 2 - (block.offsetLeft + width / 2)) * move;
       const y = (truckTop + truck.current!.offsetHeight * 0.15 - H * BLOCK_TOP) * move;
       const centre = block.offsetLeft + width / 2 + x;
-      const lift = H * 0.44 * move; // The camera moves down, so the jib leaves the top.
+      const lift = H * 0.48 * move; // The camera moves down, so the jib leaves the top.
       const hook = H * BLOCK_TOP + y - slings * scale - release * H * 0.5;
 
       word.current!.style.opacity = `${1 - fade}`;
@@ -238,7 +238,7 @@ export function CraneScene({ art, services, facts }: Props) {
     const section = root.current!;
     if (!section.dataset.story) return;
     const overflow = track.current!.scrollWidth - stage.current!.clientWidth;
-    const share = Math.min(1, Math.max(0, (element.offsetLeft - 40) / overflow));
+    const share = Math.min(1, Math.max(0, (element.getBoundingClientRect().left - track.current!.getBoundingClientRect().left - 40) / overflow));
     const distance = section.offsetHeight - stage.current!.clientHeight;
     const start = section.getBoundingClientRect().top + window.scrollY - parseFloat(getComputedStyle(stage.current!.parentElement!).top);
     window.scrollTo({ top: start + distance * (0.6 + 0.35 * share), behavior: "instant" });
@@ -261,7 +261,7 @@ export function CraneScene({ art, services, facts }: Props) {
           <Sky />
 
           {/* Crane, its mast just right of the name. */}
-          <div ref={crane} className="absolute top-0 h-[200%] w-0" style={{ left: "calc(50% + max(var(--e) * 2.4, var(--e) * 2.06 + 34px))" }}>
+          <div ref={crane} className="absolute top-0 h-[218%] w-0" style={{ left: "calc(50% + max(var(--e) * 2.4, var(--e) * 2.06 + 34px))" }}>
             <div className="relative aspect-[2/3] h-full -translate-x-[82%]">
               {/* Served as it is: already sized, and resizing softens the thin steelwork. */}
               {art.crane ? <Image src={art.crane} alt="" fill unoptimized preload className="object-contain object-top" /> : <Crane />}
@@ -277,7 +277,7 @@ export function CraneScene({ art, services, facts }: Props) {
           </div>
 
           <div ref={word} className="absolute inset-0">
-            <p className="absolute top-[30%] hidden text-2xl leading-snug font-medium lg:block" style={{ left: "calc(50% + var(--e) * 0.3)" }}>
+            <p className="absolute top-[32%] hidden text-2xl leading-snug font-medium lg:block" style={{ left: "calc(50% + var(--e) * 0.3)" }}>
               Built to last.
               <br />
               Since 1994.
