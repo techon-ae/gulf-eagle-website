@@ -25,7 +25,7 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${inter.variable} ${jakarta.variable} ${exo.variable}`}>
+    <html lang="en" data-scroll-behavior="smooth" className={`${inter.variable} ${jakarta.variable} ${exo.variable}`}>
       <body className="flex min-h-dvh flex-col">{children}</body>
     </html>
   );

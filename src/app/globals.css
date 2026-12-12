@@ -28,6 +28,11 @@
 @layer base {
   html {
     scroll-behavior: smooth;
+    /* Room for the sticky header, so links never scroll content under it. */
+    scroll-padding-top: 5rem;
+    @media (width >= 64rem) {
+      scroll-padding-top: 113px;
+    }
   }
   body {
     @apply bg-white font-sans text-ink antialiased;

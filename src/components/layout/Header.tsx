@@ -56,7 +56,7 @@ export function Header() {
           </a>
         </p>
       </div>
-      <div className="container-site flex h-20 items-center justify-between gap-6 lg:h-[72px]">
+      <div className="container-site flex h-20 items-center justify-between gap-6 lg:h-[77px] lg:pb-[5px]">
         <Link href="/" className="shrink-0" aria-label="Gulf Eagle Contracting, home">
           <SiteImage name="brand-gec-logo" sizes="280px" className="h-11 w-auto xl:h-[58px]" preload />
         </Link>
