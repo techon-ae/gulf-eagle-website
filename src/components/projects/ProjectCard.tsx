@@ -28,7 +28,7 @@ export function ProjectCard({
           />
         )}
       </div>
-      <p className={`mt-5 text-xs font-medium tracking-wide uppercase ${dark ? "text-[#ff6b5e]" : "text-brand-dark"}`}>
+      <p className={`mt-5 text-xs font-medium tracking-wide uppercase ${dark ? "text-brand" : "text-brand-dark"}`}>
         {categoryLabel[project.category]}
         {project.location ? ` · ${project.location}` : ""}
       </p>

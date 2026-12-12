@@ -13,6 +13,7 @@
   --color-muted: #696969;
   --color-muted-dark: #8a8a8a;
   --color-line: #e5e5e5;
+  --color-night: #171717;
 
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
   --font-display: var(--font-jakarta), var(--font-inter), ui-sans-serif, sans-serif;
@@ -53,6 +54,15 @@
   }
   @media (width >= 90rem) {
     padding-inline: 1rem;
+  }
+}
+
+/* Exo, the typeface of the second Figma design (header, landing page, footer). */
+@utility font-figma {
+  font-family: var(--font-exo), var(--font-sans);
+  & :is(h1, h2, h3) {
+    font-family: inherit;
+    letter-spacing: -0.01em;
   }
 }
 

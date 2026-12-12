@@ -124,3 +124,18 @@ Brochure pages (all 901x1196 unless noted, 50-170 KB). "Crop" means the photo mu
 - slides/*.jpg (400x267): fine for cards, too small for service-page heroes. Better originals needed.
 - Every brochure crop: max ~900 px wide. Fine for cards and galleries. A full-width hero (1440+ px) needs a better source photo.
 - logo.png: needs vector.
+
+## Stock photos (assets-source/stock)
+
+From Unsplash (Unsplash License). Generic construction scenes, **not Gulf Eagle projects**: never use them as project photos.
+
+| File | Source |
+|---|---|
+| site-workers-rebar.jpg | https://images.unsplash.com/photo-1768926968986-a88590ce5025 |
+| engineers-checklist.jpg | https://images.unsplash.com/photo-1742112125567-3e8967bad60f |
+| engineers-scaffolding.jpg | https://images.unsplash.com/photo-1591588582259-e675bd2e6088 |
+| engineers-blockwork.jpg | https://images.unsplash.com/photo-1694521787193-9293daeddbaa |
+| crane-lift.jpg | https://images.unsplash.com/photo-1751054720514-067105f538d4 |
+| site-briefing.jpg | https://images.unsplash.com/photo-1541888946425-d81bb19240f5 |
+| rebar-grid.jpg | https://images.unsplash.com/photo-1768677903496-becc4be07258 |
+| tower-cranes.jpg | https://images.unsplash.com/photo-1575230167650-dce335edc7f4 |

@@ -389,6 +389,46 @@
       "out": "site/tile-mep-equipment",
       "alt": "Pump, pipework and control panels of a mechanical plant room",
       "note": "Retouched/upscaled pack image, approved for use by the client on 2026-12-11"
+    },
+    {
+      "src": "../../stock/site-workers-rebar.jpg",
+      "out": "stock/site-workers-rebar",
+      "alt": "Two construction workers in orange safety vests fixing reinforcement steel on a building site"
+    },
+    {
+      "src": "../../stock/engineers-checklist.jpg",
+      "out": "stock/engineers-checklist",
+      "alt": "Two site engineers in white hard hats reviewing notes beside steel sections"
+    },
+    {
+      "src": "../../stock/engineers-scaffolding.jpg",
+      "out": "stock/engineers-scaffolding",
+      "alt": "Engineers discussing works beside scaffolding on a construction site"
+    },
+    {
+      "src": "../../stock/engineers-blockwork.jpg",
+      "out": "stock/engineers-blockwork",
+      "alt": "Three engineers in safety vests checking a concrete block wall"
+    },
+    {
+      "src": "../../stock/crane-lift.jpg",
+      "out": "stock/crane-lift",
+      "alt": "Two workers watching a crane lift materials"
+    },
+    {
+      "src": "../../stock/site-briefing.jpg",
+      "out": "stock/site-briefing",
+      "alt": "Site team lined up for a briefing on a concrete slab"
+    },
+    {
+      "src": "../../stock/rebar-grid.jpg",
+      "out": "stock/rebar-grid",
+      "alt": "Worker in a safety vest walking across a reinforcement steel grid"
+    },
+    {
+      "src": "../../stock/tower-cranes.jpg",
+      "out": "stock/tower-cranes",
+      "alt": "Tower cranes silhouetted against an evening sky"
     }
   ]
 }

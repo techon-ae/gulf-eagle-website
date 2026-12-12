@@ -2,6 +2,62 @@
 export type SiteImage = { src: string; width: number; height: number; alt: string; blurDataURL: string };
 
 export const images = {
+  "stock-site-workers-rebar": {
+    "src": "/images/stock/site-workers-rebar.webp",
+    "width": 2000,
+    "height": 1333,
+    "alt": "Two construction workers in orange safety vests fixing reinforcement steel on a building site",
+    "blurDataURL": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAADQAQCdASoKAAcAA4BaJZwAAsaQ/yc8AAD+4jo4JuNBnJ9DlqmLsY1D2h51c/MwPInHrG5Z+IhWtW2AAAA="
+  },
+  "stock-engineers-checklist": {
+    "src": "/images/stock/engineers-checklist.webp",
+    "width": 2000,
+    "height": 1333,
+    "alt": "Two site engineers in white hard hats reviewing notes beside steel sections",
+    "blurDataURL": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADQAQCdASoKAAcAA4BaJZACdADbqzcogAD8L5sh/BQ7bZHjPZbkToMJWHw3wEmraNkkxfR/LvSlq+FLuwB5emoKLerrZHJMWZfbo4NVV8AAAA=="
+  },
+  "stock-engineers-scaffolding": {
+    "src": "/images/stock/engineers-scaffolding.webp",
+    "width": 2000,
+    "height": 1500,
+    "alt": "Engineers discussing works beside scaffolding on a construction site",
+    "blurDataURL": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADwAQCdASoKAAgAA4BaJQBOgBu20y8zkgAA/kDl7jCRw+P6+XE+06VsbD49OGUd5nAVowSr99JPnh7a3gdJdLeMoeiAAA=="
+  },
+  "stock-engineers-blockwork": {
+    "src": "/images/stock/engineers-blockwork.webp",
+    "width": 2000,
+    "height": 1336,
+    "alt": "Three engineers in safety vests checking a concrete block wall",
+    "blurDataURL": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAACwAQCdASoKAAcAA4BaJYwAAlmF7OwAAP7Cgu6+vX7R05m1S88wVVCgAN0zCkmJocbo3dT7dluP+xzYjVKqQAAA"
+  },
+  "stock-crane-lift": {
+    "src": "/images/stock/crane-lift.webp",
+    "width": 2000,
+    "height": 2998,
+    "alt": "Two workers watching a crane lift materials",
+    "blurDataURL": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADQAQCdASoKAA8AA4BaJbACdAEOOf+PkAD+kXP1uxfSaehuu+Ig2KHMtvCq6S83FE6vQm1hsRNBz1Y2h8nDQ41gxMPRUvn3H/L40A6sAAA="
+  },
+  "stock-site-briefing": {
+    "src": "/images/stock/site-briefing.webp",
+    "width": 2000,
+    "height": 1333,
+    "alt": "Site team lined up for a briefing on a concrete slab",
+    "blurDataURL": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAACwAQCdASoKAAcAA4BaJaQAAuUxBNAAAPZFewbaPfceYKEtxHIg3HiJKZKTIvMuAAAAAA=="
+  },
+  "stock-rebar-grid": {
+    "src": "/images/stock/rebar-grid.webp",
+    "width": 2000,
+    "height": 1328,
+    "alt": "Worker in a safety vest walking across a reinforcement steel grid",
+    "blurDataURL": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAADQAQCdASoKAAcAA4BaJZwAAptjqDlQAAD9vIEKBXpkFwB70VZ2mJWGkzxgsAGjxQAAAA=="
+  },
+  "stock-tower-cranes": {
+    "src": "/images/stock/tower-cranes.webp",
+    "width": 2000,
+    "height": 1328,
+    "alt": "Tower cranes silhouetted against an evening sky",
+    "blurDataURL": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAAAQAgCdASoKAAcAA4BaJYgCdH8AFb958wgAAP5BA2kdjKSV/oqw7DEsTd6sBrNF/YbVXLIoP4rN5cDCDx+4zAAA"
+  },
   "brand-gec-logo": {
     "src": "/images/brand/gec-logo.webp",
     "width": 280,

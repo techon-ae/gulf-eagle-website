@@ -28,6 +28,11 @@ export const ChevronDown = (p: P) => (
     <path d="m6 9 6 6 6-6" />
   </svg>
 );
+export const ChevronsRight = (p: P) => (
+  <svg viewBox="0 0 24 24" aria-hidden="true" {...base} {...p}>
+    <path d="m6 6 6 6-6 6M13 6l6 6-6 6" />
+  </svg>
+);
 export const Download = (p: P) => (
   <svg viewBox="0 0 24 24" aria-hidden="true" {...base} {...p}>
     <path d="M12 4v12m0 0-5-5m5 5 5-5M5 20h14" />

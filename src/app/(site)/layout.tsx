@@ -8,7 +8,7 @@ export default function SiteLayout({ children }: { children: React.ReactNode }) 
   return (
     <>
       <JsonLd data={organizationJsonLd()} />
-      <Suspense fallback={<div className="h-20 lg:h-[104px]" aria-hidden="true" />}>
+      <Suspense fallback={<div className="h-20 lg:h-[124px]" aria-hidden="true" />}>
         <Header />
       </Suspense>
       <main id="main" className="flex-1">
