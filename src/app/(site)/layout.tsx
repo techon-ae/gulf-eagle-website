@@ -1,4 +1,5 @@
 import { Suspense } from "react";
+import { Aos } from "@/components/ui/Aos";
 import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
 import { JsonLd } from "@/components/seo/JsonLd";
@@ -15,6 +16,11 @@ export default function SiteLayout({ children }: { children: React.ReactNode }) 
         {children}
       </main>
       <Footer />
+      <Aos />
+      {/* Without JavaScript nothing would ever fade in, so show it all. */}
+      <noscript>
+        <style>{"[data-aos]{opacity:1!important;transform:none!important}"}</style>
+      </noscript>
     </>
   );
 }

@@ -8,7 +8,7 @@ import { getServices } from "@/lib/data/settings";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Core Construction Services",
+  title: "Construction Services",
   description:
     "Civil construction, metal structures and K-Span, caravans manufacturing and MEP services by Gulf Eagle Contracting in Abu Dhabi, UAE.",
   path: "/services",
@@ -18,9 +18,9 @@ export default async function ServicesPage() {
   const services = await getServices();
   return (
     <>
-      <Breadcrumbs items={[{ name: "Core Construction", path: "/services" }]} />
+      <Breadcrumbs items={[{ name: "Services", path: "/services" }]} />
       <PageHeader
-        eyebrow="Core construction"
+        eyebrow="Our services"
         title="Four divisions, one accountable contractor"
         intro="From high-rise towers to K-Span hangars, porta cabins and MEP installations, delivered by our own teams and facilities."
         image="site-tile-covered-parking"

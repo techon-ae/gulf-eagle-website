@@ -2,6 +2,13 @@
 export type SiteImage = { src: string; width: number; height: number; alt: string; blurDataURL: string };
 
 export const images = {
+  "stock-hero-cranes": {
+    "src": "/images/stock/hero-cranes.webp",
+    "width": 2400,
+    "height": 1600,
+    "alt": "Tower cranes over a construction site at dusk",
+    "blurDataURL": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAADwAQCdASoKAAcAA4BaJYwCdADcTablQAAA/kCdcQC1hA9+DSsLY/adW/m3+VxcwqFS4XYTzCZWgM9zCEAAAA=="
+  },
   "stock-site-workers-rebar": {
     "src": "/images/stock/site-workers-rebar.webp",
     "width": 2000,
@@ -60,10 +67,10 @@ export const images = {
   },
   "brand-gec-logo": {
     "src": "/images/brand/gec-logo.webp",
-    "width": 280,
-    "height": 60,
+    "width": 1200,
+    "height": 235,
     "alt": "Gulf Eagle Contracting Co. logo",
-    "blurDataURL": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4WAoAAAAQAAAACQAAAQAAQUxQSBUAAAAA0NdxcVVJVms9NNTfPDs5M0g9OScAVlA4ICYAAACQAQCdASoKAAIAA4BaJZQAAudFtmAA/SgpyO2atGi+4rNoYrIAAA=="
+    "blurDataURL": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4WAoAAAAQAAAACQAAAQAAQUxQSBUAAAAA/86BiGRlcH5NVP/UYGRhYHBbZ1EAVlA4ICIAAACQAQCdASoKAAIAA4BaJYwAAp1HJkgA9OmmOp6WGXotC4AA"
   },
   "brand-gec-cover-towers-abu-dhabi": {
     "src": "/images/brand/gec-cover-towers-abu-dhabi.webp",

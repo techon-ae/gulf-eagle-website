@@ -124,7 +124,7 @@ export default async function ProjectPage({ params }: PageProps<"/projects/[slug
       </section>
 
       {project.details && (
-        <section aria-label="Project details" className="container-site py-10">
+        <section data-aos="fade-up" aria-label="Project details" className="container-site py-10">
           <div
             className="prose-gec max-w-3xl text-lg leading-relaxed text-muted"
             dangerouslySetInnerHTML={{ __html: project.details }}
@@ -133,7 +133,7 @@ export default async function ProjectPage({ params }: PageProps<"/projects/[slug
       )}
 
       {gallery.length > 1 && (
-        <section aria-labelledby="gallery-heading" className="container-site py-12">
+        <section data-aos="fade-up" aria-labelledby="gallery-heading" className="container-site py-12">
           <h2 id="gallery-heading" className="text-[2rem] font-bold lg:text-5xl">
             Gallery
           </h2>
@@ -144,7 +144,7 @@ export default async function ProjectPage({ params }: PageProps<"/projects/[slug
       )}
 
       {related.length > 0 && (
-        <section aria-labelledby="related-heading" className="container-site py-12">
+        <section data-aos="fade-up" aria-labelledby="related-heading" className="container-site py-12">
           <div className="flex flex-wrap items-end justify-between gap-4">
             <h2 id="related-heading" className="text-[2rem] font-bold lg:text-5xl">
               Related projects

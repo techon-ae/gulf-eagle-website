@@ -6,8 +6,8 @@ import { SiteImage } from "@/components/ui/SiteImage";
 export function Hero() {
   return (
     <section className="relative -mt-20 flex min-h-[600px] items-center overflow-hidden bg-night lg:-mt-[124px] lg:min-h-[720px]">
-      <SiteImage name="stock-site-workers-rebar" fill preload sizes="100vw" className="object-cover object-[65%_center]" />
-      <div aria-hidden="true" className="absolute inset-0 bg-linear-to-r from-black/75 via-black/45 to-transparent" />
+      <SiteImage name="stock-hero-cranes" fill preload sizes="100vw" className="object-cover object-[center_60%]" />
+      <div aria-hidden="true" className="absolute inset-0 bg-linear-to-r from-black/65 via-black/30 to-transparent" />
       {/* Light fade so the dark logo stays readable over the photo. */}
       <div aria-hidden="true" className="absolute inset-x-0 top-0 h-44 bg-linear-to-b from-white via-white/70 to-transparent" />
 

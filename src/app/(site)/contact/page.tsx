@@ -86,7 +86,7 @@ export default function ContactPage() {
         />
       </div>
       {company.mapEmbedUrl && (
-        <section aria-label="Map" className="container-site pb-16">
+        <section data-aos="fade-up" aria-label="Map" className="container-site pb-16">
           <iframe
             title="Gulf Eagle Contracting office location"
             src={company.mapEmbedUrl}

@@ -11,7 +11,7 @@ export function ProcessSteps() {
     <section aria-labelledby="process-heading" className="container-site py-20 lg:px-24 lg:py-32">
       <div className="grid gap-12 lg:grid-cols-[minmax(0,380px)_1fr] lg:gap-24">
         <div className="self-start lg:sticky lg:top-40">
-          <h2 id="process-heading" className="text-5xl leading-[1.02] font-bold uppercase lg:text-7xl">
+          <h2 data-aos="fade-up" id="process-heading" className="text-5xl leading-[1.02] font-bold uppercase lg:text-7xl">
             How we
             <span className="block text-brand">deliver</span>
           </h2>
@@ -24,6 +24,7 @@ export function ProcessSteps() {
           {steps.map((s, i) => (
             <li
               key={s.title}
+              data-aos="fade-up"
               className="group relative grid grid-cols-[auto_1fr] items-baseline gap-x-6 border-b border-ink/15 py-8 sm:gap-x-12 lg:py-11"
             >
               {/* Red rule that draws across the row on hover. */}

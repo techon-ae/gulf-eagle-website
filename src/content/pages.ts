@@ -18,7 +18,7 @@ export const home = {
     "Three decades of delivery for military, government and private clients, backed by a documented quality system, in-house steel, caravan and carpentry facilities, and a safety culture that targets zero lost hours to injuries.",
   why: [
     {
-      title: "30+ years of construction experience",
+      title: "Construction experience since 1994",
       body: "Established in 1994 and registered with government departments and the private sector, with projects delivered across Abu Dhabi, Al Ain and the Northern Emirates.",
     },
     {

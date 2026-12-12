@@ -5,7 +5,7 @@ export function WhatWeDo() {
   return (
     <section aria-labelledby="what-heading" className="bg-surface py-16 lg:py-24">
       <div className="container-site grid items-center gap-12 lg:grid-cols-2 lg:gap-16 lg:px-24">
-        <div className="grid grid-cols-8">
+        <div data-aos="fade-up" className="grid grid-cols-8">
           <div className="relative col-span-6 col-start-3 row-start-1 aspect-[9/8] overflow-hidden rounded-tile">
             <SiteImage name="stock-engineers-checklist" fill sizes="(min-width: 1024px) 420px, 75vw" className="object-cover" />
           </div>
@@ -17,7 +17,7 @@ export function WhatWeDo() {
           </div>
         </div>
 
-        <div>
+        <div data-aos="fade-up" data-aos-delay="150">
           <h2 id="what-heading" className="text-3xl font-bold">
             What we do!
           </h2>

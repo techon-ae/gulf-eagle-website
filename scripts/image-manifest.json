@@ -2,10 +2,9 @@
   "rawRoot": "assets-source/raw/Gulf-Eagle-Website-Images",
   "images": [
     {
-      "src": "01-originals/img/logo.png",
+      "src": "../../brand/gec-logo.png",
       "out": "brand/gec-logo",
-      "alt": "Gulf Eagle Contracting Co. logo",
-      "note": "Raster logo 280x60: replace with vector"
+      "alt": "Gulf Eagle Contracting Co. logo"
     },
     {
       "src": "03-brochure/embedded-images/p01-00-page-art.jpg",
@@ -429,6 +428,11 @@
       "src": "../../stock/tower-cranes.jpg",
       "out": "stock/tower-cranes",
       "alt": "Tower cranes silhouetted against an evening sky"
+    },
+    {
+      "src": "../../stock/hero-cranes.jpg",
+      "out": "stock/hero-cranes",
+      "alt": "Tower cranes over a construction site at dusk"
     }
   ]
 }

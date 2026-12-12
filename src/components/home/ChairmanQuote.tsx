@@ -9,7 +9,7 @@ import { SiteImage } from "@/components/ui/SiteImage";
 export function ChairmanQuote() {
   return (
     <section aria-labelledby="chairman-heading" className="container-site py-16 lg:py-24">
-      <figure className="grid gap-8 rounded-card bg-surface p-4 sm:p-8 lg:grid-cols-[minmax(0,634px)_1fr] lg:gap-11">
+      <figure data-aos="fade-up" className="grid gap-8 rounded-card bg-surface p-4 sm:p-8 lg:grid-cols-[minmax(0,634px)_1fr] lg:gap-11">
         <div className="relative aspect-[634/504] overflow-hidden rounded-tile">
           <SiteImage
             name="site-tile-tower"

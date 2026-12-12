@@ -14,7 +14,7 @@ export function ContactSection({
 }) {
   return (
     <section aria-labelledby="contact-heading" className="container-site grid gap-10 py-16 lg:grid-cols-2 lg:gap-14 lg:py-24">
-      <div>
+      <div data-aos="fade-up">
         <SectionTitle id="contact-heading" as={headingLevel} lines={title} className="max-w-lg" />
         <p className="mt-4 max-w-md text-[1.0625rem] leading-relaxed text-muted">{intro}</p>
         <ul className="mt-10 grid gap-4">
@@ -30,7 +30,9 @@ export function ContactSection({
           </li>
         </ul>
       </div>
-      <ContactForm />
+      <div data-aos="fade-up" data-aos-delay="150">
+        <ContactForm />
+      </div>
     </section>
   );
 }

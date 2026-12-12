@@ -79,7 +79,7 @@ export function Header() {
                   {item.children && <ChevronDown className="size-3.5" />}
                 </Link>
                 {item.children && (
-                  <ul className="invisible absolute top-full left-1/2 w-60 -translate-x-1/2 rounded-tile bg-white p-2 font-normal text-ink opacity-0 shadow-[0_16px_40px_rgba(0,0,0,0.12)] transition-all duration-150 group-focus-within:visible group-focus-within:opacity-100 group-hover:visible group-hover:opacity-100">
+                  <ul className="invisible absolute top-full left-1/2 w-60 -translate-x-1/2 rounded-tile bg-white p-2 font-normal text-ink opacity-0 shadow-[0_16px_40px_rgba(0,0,0,0.12)] transition-all duration-150 group-has-focus-visible:visible group-has-focus-visible:opacity-100 group-hover:visible group-hover:opacity-100">
                     {item.children.map((c) => (
                       <li key={c.href}>
                         <Link

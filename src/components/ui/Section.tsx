@@ -51,15 +51,15 @@ export function PageHeader({
   children?: ReactNode;
 }) {
   return (
-    <header className="container-site pt-10 pb-12 lg:pt-20 lg:pb-16">
+    <header className="container-site pt-6 pb-8 lg:pt-8 lg:pb-10">
       {eyebrow && <Eyebrow>{eyebrow}</Eyebrow>}
-      <h1 className="mt-3 max-w-4xl text-[2.5rem] leading-[1.15] font-bold sm:text-5xl lg:text-[4.25rem] lg:leading-[1.25]">
+      <h1 className="mt-2 max-w-4xl text-3xl leading-[1.15] font-bold sm:text-4xl lg:text-5xl">
         {title}
       </h1>
-      {intro && <p className="mt-6 max-w-2xl text-lg leading-relaxed text-muted">{intro}</p>}
+      {intro && <p className="mt-3 max-w-2xl text-lg leading-relaxed text-muted">{intro}</p>}
       {children}
       {image && (
-        <div className="relative mt-10 aspect-[16/9] overflow-hidden rounded-card bg-surface sm:aspect-[2/1] lg:mt-14 lg:aspect-[3/1]">
+        <div className="relative mt-6 aspect-[16/9] overflow-hidden rounded-card bg-surface sm:aspect-[3/1] lg:mt-8 lg:aspect-[4/1]">
           <SiteImage
             name={image}
             fill

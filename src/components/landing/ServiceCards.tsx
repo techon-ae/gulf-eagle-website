@@ -8,7 +8,7 @@ export async function ServiceCards() {
   const services = await getServices();
   return (
     <section aria-labelledby="experience-intro" className="container-site py-16 lg:py-24">
-      <div className="text-center">
+      <div data-aos="fade-up" className="text-center">
         <p className="text-sm font-bold tracking-widest text-brand-dark uppercase">Great experience in building</p>
         <h2 id="experience-intro" className="mt-3 text-3xl font-bold sm:text-4xl">
           Our core services
@@ -16,10 +16,10 @@ export async function ServiceCards() {
         <span aria-hidden="true" className="mx-auto mt-4 block h-1 w-16 bg-brand" />
       </div>
       <ul className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-        {services.map((s) => (
-          <li
-            key={s.slug}
-            className="group relative flex flex-col overflow-hidden rounded-tile border border-line bg-white shadow-[0_12px_40px_rgba(0,0,0,0.06)] transition duration-300 hover:-translate-y-1 hover:shadow-[0_24px_60px_rgba(0,0,0,0.14)]"
+        {services.map((s, i) => (
+          <li key={s.slug} data-aos="fade-up" data-aos-delay={i * 100} className="flex">
+            <div
+            className="group relative flex w-full flex-col overflow-hidden rounded-tile border border-line bg-white shadow-[0_12px_40px_rgba(0,0,0,0.06)] transition duration-300 hover:-translate-y-1 hover:shadow-[0_24px_60px_rgba(0,0,0,0.14)]"
           >
             <div className="relative aspect-[4/3] overflow-hidden border-b-4 border-brand">
               <SiteImage
@@ -44,6 +44,7 @@ export async function ServiceCards() {
                 </span>
               </Link>
             </div>
+          </div>
           </li>
         ))}
       </ul>

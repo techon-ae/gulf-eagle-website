@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { AboutNav } from "@/components/about/AboutNav";
 import { CtaBand } from "@/components/home/CtaBand";
+import { ExperienceBand } from "@/components/landing/ExperienceBand";
 import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
 import { PageHeader, SectionTitle } from "@/components/ui/Section";
 import { SiteImage } from "@/components/ui/SiteImage";
@@ -27,27 +28,9 @@ export default function AboutPage() {
       />
       <AboutNav current="/about" />
 
-      <section aria-labelledby="profile-heading" className="container-site grid gap-12 py-16 lg:grid-cols-[1fr_minmax(0,520px)] lg:gap-20 lg:py-24">
-        <div>
-          <SectionTitle id="profile-heading" lines="Our profile" />
-          <div className="mt-8 grid gap-5 text-lg leading-relaxed text-muted">
-            {about.profile.map((p) => (
-              <p key={p.slice(0, 20)}>{p}</p>
-            ))}
-          </div>
-        </div>
-        <div className="relative aspect-[4/5] overflow-hidden rounded-card">
-          <SiteImage
-            name="projects-commercial-building-musaffah-abu-dhabi-01"
-            fill
-            preload
-            sizes="(min-width: 1024px) 520px, 100vw"
-            className="object-cover"
-          />
-        </div>
-      </section>
+      <ExperienceBand />
 
-      <section aria-labelledby="mission-heading" className="container-site py-10">
+      <section data-aos="fade-up" aria-labelledby="mission-heading" className="container-site py-10">
         <div className="relative rounded-card bg-surface px-6 pt-16 pb-12 sm:px-10 lg:px-14 lg:pt-20 lg:pb-16">
           <div className="notch-tl">
             <h2 id="mission-heading" className="pt-1 pr-2 font-sans text-[0.9375rem] font-normal tracking-normal text-brand-dark">
@@ -59,7 +42,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <section aria-labelledby="principles-heading" className="container-site py-16 lg:py-24">
+      <section data-aos="fade-up" aria-labelledby="principles-heading" className="container-site py-16 lg:py-24">
         <SectionTitle id="principles-heading" lines="What drives us" />
         <dl className="mt-10 border-t-2 border-ink">
           {about.principles.map((p) => (
@@ -71,7 +54,7 @@ export default function AboutPage() {
         </dl>
       </section>
 
-      <section aria-labelledby="values-heading" className="container-site grid gap-12 py-16 lg:grid-cols-2 lg:py-24">
+      <section data-aos="fade-up" aria-labelledby="values-heading" className="container-site grid gap-12 py-16 lg:grid-cols-2 lg:py-24">
         <div>
           <SectionTitle id="values-heading" lines="Our values" />
           <ul className="mt-8 grid gap-3">
@@ -96,7 +79,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <section aria-labelledby="facilities-heading" className="px-2 sm:px-4 lg:px-7">
+      <section data-aos="fade-up" aria-labelledby="facilities-heading" className="px-2 sm:px-4 lg:px-7">
         <div className="rounded-card bg-ink py-16 text-white lg:py-24">
           <div className="container-site lg:px-[4.75rem]">
             <SectionTitle id="facilities-heading" lines={["In-house facilities", "in Musaffah, Abu Dhabi"]} />

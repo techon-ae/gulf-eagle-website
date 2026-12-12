@@ -10,7 +10,7 @@ export function Breadcrumbs({ items }: { items: Crumb[] }) {
   return (
     <>
       <JsonLd data={breadcrumbJsonLd(all)} />
-      <nav aria-label="Breadcrumb" className="container-site pt-8">
+      <nav aria-label="Breadcrumb" className="container-site pt-4">
         <ol className="flex flex-wrap items-center gap-2 text-sm text-muted">
           {all.map((c, i) => (
             <li key={c.path} className="flex items-center gap-2">

@@ -49,7 +49,7 @@ export const mainNav: NavItem[] = [
     ],
   },
   {
-    label: "Core Construction",
+    label: "Services",
     href: "/services",
     children: [
       { label: "Civil Construction", href: "/services/civil-construction" },
@@ -72,7 +72,7 @@ export const mainNav: NavItem[] = [
 
 export const footerNav: NavItem[] = [
   { label: "About", href: "/about" },
-  { label: "Core Construction", href: "/services" },
+  { label: "Services", href: "/services" },
   { label: "Projects", href: "/projects" },
   { label: "Careers", href: "/careers" },
   { label: "Contact", href: "/contact" },

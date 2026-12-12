@@ -145,3 +145,5 @@ From Unsplash (Unsplash License). Generic construction scenes, **not Gulf Eagle 
 | villa.jpg | https://images.unsplash.com/photo-1602343168117-bb8ffe3e2e9f |
 | steel-roof.jpg | https://images.unsplash.com/photo-1509024368907-57294758cfc5 |
 | electrician.jpg | https://images.unsplash.com/photo-1621905251189-08b45d6a269e |
+
+`stock/hero-cranes.jpg` (landing hero) was supplied by the client contact in chat. Source and licence are not yet confirmed.

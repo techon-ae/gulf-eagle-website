@@ -53,7 +53,7 @@ export default async function ServicePage({ params }: PageProps<"/services/[slug
       />
       <Breadcrumbs
         items={[
-          { name: "Core Construction", path: "/services" },
+          { name: "Services", path: "/services" },
           { name: service.title, path: `/services/${service.slug}` },
         ]}
       />
@@ -86,7 +86,7 @@ export default async function ServicePage({ params }: PageProps<"/services/[slug
       </section>
 
       {service.lists && (
-        <section aria-label={`${service.title} details`} className={`container-site grid gap-6 py-10 ${single ? "" : "md:grid-cols-2 xl:grid-cols-3"}`}>
+        <section data-aos="fade-up" aria-label={`${service.title} details`} className={`container-site grid gap-6 py-10 ${single ? "" : "md:grid-cols-2 xl:grid-cols-3"}`}>
           {service.lists.map((l, i) => (
             <div key={l.title} className={`rounded-card p-8 ${i === 0 ? "bg-brand text-white" : "bg-surface"}`}>
               <h2 className="font-sans text-2xl font-semibold tracking-normal">{l.title}</h2>
@@ -104,7 +104,7 @@ export default async function ServicePage({ params }: PageProps<"/services/[slug
       )}
 
       {service.gallery.length > 0 && (
-        <section aria-labelledby="gallery-heading" className="container-site py-16">
+        <section data-aos="fade-up" aria-labelledby="gallery-heading" className="container-site py-16">
           <h2 id="gallery-heading" className="text-[2rem] font-bold lg:text-5xl">
             Our work
           </h2>

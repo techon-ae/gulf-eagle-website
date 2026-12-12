@@ -14,11 +14,11 @@ export function ServiceShowcase({ items }: { items: Item[] }) {
   const item = items[active];
   return (
     <section aria-labelledby="scope-heading" className="container-site py-20 lg:px-24 lg:py-32">
-      <h2 id="scope-heading" className="text-sm font-bold tracking-widest text-brand-dark uppercase">
+      <h2 data-aos="fade-up" id="scope-heading" className="text-sm font-bold tracking-widest text-brand-dark uppercase">
         What we take on
       </h2>
       <div className="mt-8 grid gap-12 lg:grid-cols-[1.1fr_1fr] lg:gap-20">
-        <ul className="border-t-2 border-ink">
+        <ul data-aos="fade-up" className="border-t-2 border-ink">
           {items.map((s, i) => (
             <li key={s.slug} className="border-b border-ink/15">
               <button
@@ -38,7 +38,7 @@ export function ServiceShowcase({ items }: { items: Item[] }) {
           ))}
         </ul>
 
-        <div>
+        <div data-aos="fade-up" data-aos-delay="150">
           <div className="relative aspect-[4/3] overflow-hidden bg-surface">
             <SiteImage key={item.image} name={item.image} fill sizes="(min-width: 1024px) 560px, 100vw" className="object-cover" />
           </div>

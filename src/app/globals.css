@@ -171,3 +171,50 @@
     transform: translateY(100%);
   }
 }
+
+/* Visitors who ask for less motion get the content without scroll animations. */
+@media (prefers-reduced-motion: reduce) {
+  [data-aos] {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}
+
+/* Crane load: a slow pendulum swing. */
+@keyframes sway {
+  from {
+    rotate: calc(var(--sway, 1) * -0.9deg);
+  }
+  to {
+    rotate: calc(var(--sway, 1) * 0.9deg);
+  }
+}
+
+/* Sky behind the crane. */
+@keyframes cross {
+  from {
+    translate: -260px 0;
+  }
+  to {
+    translate: 100vw 0;
+  }
+}
+
+@keyframes flap {
+  from {
+    scale: 1 1;
+  }
+  to {
+    scale: 0.9 -0.5;
+  }
+}
+
+@keyframes bob {
+  from {
+    translate: 0 -8px;
+  }
+  to {
+    translate: 0 8px;
+  }
+}

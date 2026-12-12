@@ -97,7 +97,7 @@ export function ProjectsExplorer({ projects }: { projects: Project[] }) {
         </section>
       )}
 
-      <section aria-labelledby="record-heading" className="container-site py-12">
+      <section data-aos="fade-up" aria-labelledby="record-heading" className="container-site py-12">
         <h2 id="record-heading" className="text-[2rem] font-bold lg:text-5xl">
           Project record
         </h2>

@@ -7,7 +7,7 @@ import { getBrochure } from "@/lib/data/settings";
 export async function Specialties() {
   const file = await getBrochure();
   return (
-    <section aria-labelledby="specialties-heading" className="container-site py-10 lg:py-16">
+    <section data-aos="fade-up" aria-labelledby="specialties-heading" className="container-site py-10 lg:py-16">
       <div className="relative grid gap-10 rounded-card bg-surface p-6 sm:p-10 lg:grid-cols-[minmax(0,420px)_1fr] lg:p-14">
         <div>
           <SectionTitle id="specialties-heading" lines={["Specialists in", "the fields of"]} />

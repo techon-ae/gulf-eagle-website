@@ -10,7 +10,7 @@ export async function ProjectRows() {
   return (
     <section aria-labelledby="projects-heading" className="bg-ink py-20 text-white lg:py-32">
       <div className="container-site lg:px-24">
-        <div className="flex flex-wrap items-end justify-between gap-8">
+        <div data-aos="fade-up" className="flex flex-wrap items-end justify-between gap-8">
           <h2 id="projects-heading" className="text-5xl leading-[1.02] font-bold uppercase lg:text-7xl">
             Selected
             <span className="block text-brand">work</span>
@@ -23,7 +23,7 @@ export async function ProjectRows() {
 
         <ul className="mt-14 grid gap-x-8 gap-y-14 md:grid-cols-3">
           {projects.map((p, i) => (
-            <li key={p.slug} className={`group relative ${i === 1 ? "md:mt-20" : ""}`}>
+            <li key={p.slug} data-aos="fade-up" data-aos-delay={i * 120} className={`group relative ${i === 1 ? "md:mt-20" : ""}`}>
               <div className="relative aspect-[5/7] overflow-hidden bg-night">
                 {p.cover && (
                   <ProjectImg

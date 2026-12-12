@@ -21,6 +21,7 @@
     "@tiptap/pm": "^3.35.2",
     "@tiptap/react": "^3.35.2",
     "@tiptap/starter-kit": "^3.35.2",
+    "aos": "^2.3.4",
     "bcryptjs": "^3.0.3",
     "cloudinary": "^2.11.0",
     "mongoose": "^9.13.4",
@@ -35,6 +36,7 @@
   },
   "devDependencies": {
     "@tailwindcss/turbopack": "4.3.3",
+    "@types/aos": "^3.0.8",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
