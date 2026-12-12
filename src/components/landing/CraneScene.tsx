@@ -121,7 +121,8 @@ export function CraneScene({ art, services, facts }: Props) {
 
     const draw = (time = performance.now()) => {
       frame = 0;
-      const scene = stage.current!;
+      const scene = stage.current;
+      if (!scene) return; // Leaving the page detaches the refs before the cleanup runs.
       const W = scene.clientWidth;
       const H = scene.clientHeight;
       const box = section.getBoundingClientRect();

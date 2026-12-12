@@ -14,7 +14,7 @@ export async function ServiceCards() {
         <span aria-hidden="true" className="mx-auto mt-4 block h-1 w-16 bg-brand" />
       </div>
       <div data-aos="fade-up" className="mt-12">
-        <ServicePanels services={services.map(({ slug, title, short, image }) => ({ slug, title, short, image }))} />
+        <ServicePanels services={services.map(({ slug, title, short, image, lists }) => ({ slug, title, short, image, points: lists?.[0]?.items ?? [] }))} />
       </div>
       <CtaStrip text="Offering high quality construction solutions" href="/contact" label="Build your dream now" />
     </section>

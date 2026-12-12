@@ -6,20 +6,10 @@ import { Loader } from "@/components/landing/Loader";
 import { ProcessSteps } from "@/components/landing/ProcessSteps";
 import { ProjectRows } from "@/components/landing/ProjectRows";
 import { ServiceCards } from "@/components/landing/ServiceCards";
-import { ServiceShowcase } from "@/components/landing/ServiceShowcase";
 import { WhatWeDo } from "@/components/landing/WhatWeDo";
 import { WhyTrust } from "@/components/landing/WhyTrust";
 import { home } from "@/content/pages";
-import { getServices } from "@/lib/data/settings";
-import type { ImageKey } from "@/lib/images.generated";
 import { pageMetadata } from "@/lib/seo";
-
-const scopePhotos: Record<string, ImageKey> = {
-  "civil-construction": "site-banner-waterfront",
-  "metal-structure": "site-tile-covered-parking",
-  "caravans-manufacturing": "site-service-caravan",
-  "mep-services": "site-tile-mep-equipment",
-};
 
 export const metadata: Metadata = pageMetadata({
   title: "Gulf Eagle Contracting | UAE Construction Company since 1994",
@@ -28,22 +18,13 @@ export const metadata: Metadata = pageMetadata({
   path: "/",
 });
 
-export default async function HomePage() {
-  const services = await getServices();
+export default function HomePage() {
   return (
     <div className="font-figma">
       <Loader />
       <CraneStory />
       <ServiceCards />
       <WhatWeDo />
-      <ServiceShowcase
-        items={services.map((s) => ({
-          slug: s.slug,
-          title: s.title,
-          image: scopePhotos[s.slug] ?? s.image,
-          points: s.lists?.[0]?.items ?? [],
-        }))}
-      />
       <ProcessSteps />
       <ProjectRows />
       <ChairmanQuote />

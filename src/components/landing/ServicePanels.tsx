@@ -6,7 +6,7 @@ import { ArrowUpRight } from "@/components/ui/icons";
 import { SiteImage } from "@/components/ui/SiteImage";
 import type { ImageKey } from "@/lib/images.generated";
 
-type Panel = { slug: string; title: string; short: string; image: ImageKey };
+type Panel = { slug: string; title: string; short: string; image: ImageKey; points: string[] };
 
 /** Photo panels, one open at a time: a row on desktop, a stack on small screens. */
 export function ServicePanels({ services }: { services: Panel[] }) {
@@ -21,7 +21,7 @@ export function ServicePanels({ services }: { services: Panel[] }) {
             // Touch has no hover: it opens a panel with a tap on the title button.
             onPointerEnter={(e) => e.pointerType === "mouse" && setActive(i)}
             className={`group relative min-w-0 overflow-hidden bg-night text-white transition-[flex-grow,height] duration-500 ease-out motion-reduce:transition-none lg:h-auto lg:basis-0 ${
-              open ? "h-96 lg:grow-[2.6]" : "h-28 lg:grow"
+              open ? "h-[30rem] lg:grow-[2.6]" : "h-28 lg:grow"
             }`}
           >
             <SiteImage
@@ -32,7 +32,7 @@ export function ServicePanels({ services }: { services: Panel[] }) {
             />
             <div
               aria-hidden="true"
-              className={`absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 ${open ? "to-transparent" : "to-black/30"}`}
+              className={`absolute inset-0 bg-gradient-to-t from-black/95 via-black/65 ${open ? "to-transparent" : "to-black/30"}`}
             />
             <span aria-hidden="true" className={`absolute inset-x-0 bottom-0 h-1.5 ${open ? "bg-brand" : "bg-transparent"}`} />
             <div className="absolute inset-x-0 bottom-0 p-4 xl:p-7">
@@ -57,9 +57,17 @@ export function ServicePanels({ services }: { services: Panel[] }) {
               >
                 <div className="overflow-hidden">
                   <p className="mt-3 text-[0.9375rem] leading-relaxed text-white/85">{s.short}</p>
+                  <ul className="mt-4 space-y-2 text-sm">
+                    {s.points.slice(0, 4).map((point) => (
+                      <li key={point} className="flex items-baseline gap-3">
+                        <span aria-hidden="true" className="size-1.5 shrink-0 -translate-y-0.5 bg-brand" />
+                        {point}
+                      </li>
+                    ))}
+                  </ul>
                   <Link
                     href={`/services/${s.slug}`}
-                    className="mt-5 flex items-center gap-4 text-sm font-bold uppercase after:absolute after:inset-0 after:z-10"
+                    className="mt-6 flex items-center gap-4 text-sm font-bold uppercase after:absolute after:inset-0 after:z-10"
                   >
                     <span>
                       Learn more<span className="sr-only"> about {s.title}</span>
