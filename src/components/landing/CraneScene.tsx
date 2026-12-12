@@ -253,12 +253,12 @@ export function CraneScene({ art, services, facts }: Props) {
       ref={root}
       aria-labelledby="story-heading"
       className="group relative bg-white data-[story=on]:h-[600vh]"
-      style={{ "--e": "clamp(58px, 9.4vw, 140px)", "--lw": "calc(var(--e) * 0.936)", "--ts": "min(clamp(240px, 36vw, 540px), calc((100svh - 124px) * 0.66))" } as CSSProperties}
+      style={{ "--e": "clamp(58px, 9.4vw, 140px)", "--lw": "calc(var(--e) * 0.936)", "--ts": "min(clamp(240px, 36vw, 540px), calc((100svh - 108px) * 0.66))" } as CSSProperties}
     >
       <h1 id="story-heading" className="sr-only">
         Gulf Eagle Contracting: we are building the UAE since 1994. Civil, steel, caravan and MEP works.
       </h1>
-      <div className="group-data-[story=on]:sticky group-data-[story=on]:top-20 group-data-[story=on]:h-[calc(100svh-5rem)] group-data-[story=on]:overflow-hidden lg:group-data-[story=on]:top-[124px] lg:group-data-[story=on]:h-[calc(100svh-124px)]">
+      <div className="group-data-[story=on]:sticky group-data-[story=on]:top-20 group-data-[story=on]:h-[calc(100svh-5rem)] group-data-[story=on]:overflow-hidden lg:group-data-[story=on]:top-[108px] lg:group-data-[story=on]:h-[calc(100svh-108px)]">
         <div ref={stage} aria-hidden="true" className="relative isolate h-[560px] overflow-hidden group-data-[story=on]:h-full lg:h-[660px]">
           <Sky />
 

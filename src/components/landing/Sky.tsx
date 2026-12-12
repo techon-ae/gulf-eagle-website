@@ -2,11 +2,11 @@ import { useSyncExternalStore, type CSSProperties } from "react";
 
 /* top (% of the stage), width (px), seconds to cross, head start (share of the trip). */
 const clouds = [
-  [6, 240, 110, 0.12],
-  [22, 150, 85, 0.3],
-  [10, 190, 95, 0.66],
-  [34, 120, 75, 0.84],
-  [3, 130, 130, 0.48],
+  [2, 240, 110, 0.12],
+  [7, 150, 85, 0.3],
+  [3, 190, 95, 0.66],
+  [9, 120, 75, 0.84],
+  [1, 130, 130, 0.48],
 ];
 
 /* Two small flocks, half a trip apart, so eagles are nearly always in view. */

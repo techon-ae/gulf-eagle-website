@@ -56,14 +56,14 @@ export function Header() {
           </a>
         </p>
       </div>
-      <div className="container-site flex h-20 items-center justify-between gap-6 lg:h-[88px] lg:pb-4">
+      <div className="container-site flex h-20 items-center justify-between gap-6 lg:h-[72px]">
         <Link href="/" className="shrink-0" aria-label="Gulf Eagle Contracting, home">
           <SiteImage name="brand-gec-logo" sizes="280px" className="h-11 w-auto xl:h-[58px]" preload />
         </Link>
 
         <nav
           aria-label="Main"
-          className="hidden h-[72px] flex-1 items-center justify-between rounded-l-full bg-brand-dark pl-6 text-white lg:flex xl:max-w-[60rem] xl:pl-12"
+          className="hidden h-[72px] items-center gap-6 rounded-l-full bg-brand-dark pl-6 text-white lg:flex xl:gap-10 xl:pl-10"
         >
           <ul className="flex items-center gap-4 text-sm font-semibold xl:gap-8 xl:text-[0.9375rem]">
             {mainNav.map((item) => (
@@ -128,7 +128,7 @@ export function Header() {
         <nav
           id="mobile-nav"
           aria-label="Mobile"
-          className="fixed inset-x-0 top-20 bottom-0 overflow-y-auto bg-white px-4 pb-10 lg:hidden"
+          className="absolute inset-x-0 top-full h-[calc(100dvh-5rem)] overflow-y-auto overscroll-contain bg-white px-4 pb-10 lg:hidden"
         >
           <ul className="divide-y divide-line">
             {mainNav.map((item) => (

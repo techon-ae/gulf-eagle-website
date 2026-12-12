@@ -5,7 +5,7 @@ import { SiteImage } from "@/components/ui/SiteImage";
 /** Full-bleed photo hero. Slides up under the transparent header. */
 export function Hero() {
   return (
-    <section className="relative -mt-20 flex min-h-[600px] items-center overflow-hidden bg-night lg:-mt-[124px] lg:min-h-[720px]">
+    <section className="relative -mt-20 flex min-h-[600px] items-center overflow-hidden bg-night lg:-mt-[108px] lg:min-h-[720px]">
       <SiteImage name="stock-hero-cranes" fill preload sizes="100vw" className="object-cover object-[center_60%]" />
       <div aria-hidden="true" className="absolute inset-0 bg-linear-to-r from-black/65 via-black/30 to-transparent" />
       {/* Light fade so the dark logo stays readable over the photo. */}
