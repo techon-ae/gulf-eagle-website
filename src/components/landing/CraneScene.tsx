@@ -16,7 +16,7 @@ type Props = {
 
 const JIB = 0.246; // Height of the crane's jib, as a share of the stage.
 const BLOCK_TOP = 0.52;
-const GROUND = 0.54; // Top edge of the dark panel, where the truck stands.
+const GROUND = 0.48; // Top edge of the dark panel, where the truck stands.
 /*
  * The truck turning from front to side: frames cut from a turntable video, each
  * 1200 x 586 with the tyres on the bottom edge. The last one is the side view.
@@ -251,7 +251,7 @@ export function CraneScene({ art, services, facts }: Props) {
       ref={root}
       aria-labelledby="story-heading"
       className="group relative bg-white data-[story=on]:h-[600vh]"
-      style={{ "--e": "clamp(58px, 9.4vw, 140px)", "--lw": "calc(var(--e) * 0.936)", "--ts": "min(clamp(230px, 32vw, 460px), calc((100svh - 124px) * 0.6))" } as CSSProperties}
+      style={{ "--e": "clamp(58px, 9.4vw, 140px)", "--lw": "calc(var(--e) * 0.936)", "--ts": "min(clamp(240px, 36vw, 540px), calc((100svh - 124px) * 0.66))" } as CSSProperties}
     >
       <h1 id="story-heading" className="sr-only">
         Gulf Eagle Contracting: we are building the UAE since 1994. Civil, steel, caravan and MEP works.
@@ -268,7 +268,7 @@ export function CraneScene({ art, services, facts }: Props) {
             </div>
           </div>
 
-          <div ref={skyline} className="absolute bottom-[46%] left-0 h-[30%] w-max opacity-0">
+          <div ref={skyline} className="absolute bottom-[52%] left-0 h-[30%] w-max opacity-0">
             <div ref={city} className="flex h-full w-max">
               <Skyline />
               <Skyline />
@@ -293,11 +293,11 @@ export function CraneScene({ art, services, facts }: Props) {
             </span>
           </div>
 
-          <div ref={road} className="absolute bottom-[46%] left-0 z-10 hidden h-4 w-full overflow-hidden bg-neutral-300 opacity-0 group-data-[story=on]:block">
+          <div ref={road} className="absolute bottom-[52%] left-0 z-10 hidden h-4 w-full overflow-hidden bg-neutral-300 opacity-0 group-data-[story=on]:block">
             <div ref={tarmac} className="h-full w-[calc(100%+96px)] bg-[linear-gradient(90deg,#fff_0_48px,transparent_48px)] bg-[length:96px_2px] bg-[position:0_50%] bg-repeat-x" />
           </div>
 
-          <div ref={truck} className="absolute bottom-[46%] z-10 hidden aspect-[1200/586] w-(--ts) opacity-0 group-data-[story=on]:block" style={{ left: "calc(50% - var(--ts) / 2)" }}>
+          <div ref={truck} className="absolute bottom-[52%] z-10 hidden aspect-[1200/586] w-(--ts) opacity-0 group-data-[story=on]:block" style={{ left: "calc(50% - var(--ts) / 2)" }}>
             <canvas ref={canvas} width={1200} height={586} className="size-full" />
             <div ref={extras} className="absolute inset-0 opacity-0">
               {HUBS.map((hub) => (
@@ -334,7 +334,7 @@ export function CraneScene({ art, services, facts }: Props) {
           </div>
         </div>
 
-        <div ref={panel} className="relative bg-night text-white group-data-[story=on]:absolute group-data-[story=on]:inset-x-0 group-data-[story=on]:bottom-0 group-data-[story=on]:h-[46%] group-data-[story=on]:overflow-hidden">
+        <div ref={panel} className="relative bg-night text-white group-data-[story=on]:absolute group-data-[story=on]:inset-x-0 group-data-[story=on]:bottom-0 group-data-[story=on]:h-[52%] group-data-[story=on]:overflow-hidden">
           <div
             ref={track}
             onFocus={(e) => reveal(e.target)}
@@ -392,12 +392,13 @@ export function CraneScene({ art, services, facts }: Props) {
             </div>
           </div>
 
-          <div aria-hidden="true" className="pointer-events-none absolute bottom-2 left-0 hidden w-max group-data-[story=on]:block">
-            <div ref={ticker} className="flex gap-6 text-xl font-bold whitespace-nowrap uppercase lg:text-3xl">
+          {/* The trades, on one quiet line along the bottom. */}
+          <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 bottom-0 hidden overflow-hidden border-t border-white/10 group-data-[story=on]:block">
+            <div ref={ticker} className="flex w-max items-center gap-6 py-3 text-sm font-semibold tracking-[0.2em] whitespace-nowrap text-white/55 uppercase">
               {[...TICKER, ...TICKER, ...TICKER].map((word, i) => (
                 <span key={i} className="flex items-center gap-6">
                   {word}
-                  <span className="size-2.5 rounded-full border-2 border-brand" />
+                  <span className="size-1.5 rounded-full bg-brand" />
                 </span>
               ))}
             </div>
